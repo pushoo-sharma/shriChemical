@@ -1,0 +1,387 @@
+name,url,country,region,language,category,free_listing,check,notes
+Europages,https://www.europages.com,Pan-Europe,Europe,EN/multi,B2B marketplace,freemium,known,"Pan-European B2B supplier platform; free company profile, paid visibility; strong fit for lime/chemical exporters"
+Kompass,https://www.kompass.com,Pan-Europe,Europe,EN/multi,Supplier directory,freemium,search,"Global B2B directory HQ France with country sections; free basic registration, paid boosters"
+wlw (Wer liefert was),https://www.wlw.de,Germany,Europe,DE/EN,Supplier directory,freemium,page-read,wlw FAQ: free standard company profile; key German industrial buyer platform
+wlw Austria,https://www.wlw.at,Austria,Europe,DE,Supplier directory,freemium,known,Austrian wlw/Visable site; same free standard profile
+wlw Switzerland,https://www.wlw.ch,Switzerland,Europe,DE/FR,Supplier directory,freemium,known,Swiss wlw/Visable site; same free standard profile
+IndustryStock,https://www.industrystock.com,Pan-Europe,Europe,EN/DE/multi,Chemical/Industrial directory,freemium,known,German-run industrial B2B directory; free basic entry
+chemeurope.com,https://www.chemeurope.com,Pan-Europe,Europe,EN,Chemical/Industrial directory,unconfirmed,known,Chemical industry portal with supplier/company directory
+chemie.de,https://www.chemie.de,Germany,Europe,DE,Chemical/Industrial directory,unconfirmed,known,German chemistry portal with company directory (sister of chemeurope)
+Infobel,https://www.infobel.com,Pan-Europe,Europe,EN/multi,Yellow pages,freemium,search,Belgian-run international business directory with country sections
+Brownbook,https://www.brownbook.net,Pan-Europe,Europe,EN,Local business directory,yes,search,"Free global business listing site, UK-based"
+Bizin,https://www.bizin.eu,Pan-Europe,Europe,EN/multi,Local business directory,unconfirmed,search,European business directory with country subdomains
+Bizadee,https://www.bizadee.com,Pan-Europe,Europe,EN/multi,Local business directory,unconfirmed,search,Business directory with European country subdomains
+ensun,https://www.ensun.io,Pan-Europe,Europe,EN/DE,Supplier directory,freemium,known,AI B2B supplier search engine; companies can claim profile
+Tupalo,https://www.tupalo.com,Pan-Europe,Europe,EN/DE,Maps/Reviews,unconfirmed,search,Austrian-founded local reviews directory
+Enterprise Europe Network partnership profiles,https://een.ec.europa.eu,Pan-Europe,Europe,EN,Export/Trade portal,yes,known,"EU business cooperation profiles; free, submitted through an EEN contact point"
+Go4WorldBusiness,https://www.go4worldbusiness.com,Pan-Europe,Europe,EN,B2B marketplace,freemium,search,Global B2B buy/sell leads with European country pages; free membership with limits
+Allbiz,https://all.biz,CIS,CIS,RU/EN/multi,B2B marketplace,freemium,known,"B2B platform with CIS country subdomains (ru, ua, kz, by, uz, az, ge, am, md); free basic listing"
+Webwiki DE,https://www.webwiki.de,Germany,Europe,DE,General web directory,yes,known,Website review/directory; free site entry
+Webwiki FR,https://www.webwiki.fr,France,Europe,FR,General web directory,yes,search,Website review/directory; free site entry
+Webwiki NL,https://www.webwiki.nl,Netherlands,Europe,NL,General web directory,yes,known,Website review/directory; free site entry
+Webwiki IT,https://www.webwiki.it,Italy,Europe,IT,General web directory,yes,known,Website review/directory; free site entry
+Trustpilot,https://www.trustpilot.com,Denmark,Europe,EN/multi,Maps/Reviews,freemium,search,Danish-founded review platform; free business account
+Shpock,https://www.shpock.com,Austria,Europe,DE/EN,Classifieds,yes,known,Austrian-founded classifieds app (AT/UK)
+Yell,https://www.yell.com,UK,Europe,EN,Yellow pages,yes,known,UK's main yellow pages; free basic listing
+Thomson Local,https://www.thomsonlocal.com,UK,Europe,EN,Local business directory,yes,known,Free UK business listing
+Scoot,https://www.scoot.co.uk,UK,Europe,EN,Local business directory,yes,known,Free listing; feeds a network of UK directories
+FreeIndex,https://www.freeindex.co.uk,UK,Europe,EN,Local business directory,yes,known,Free UK business directory with reviews
+Cylex UK,https://www.cylex-uk.co.uk,UK,Europe,EN,Local business directory,yes,known,Free listing
+Hotfrog UK,https://www.hotfrog.co.uk,UK,Europe,EN,Local business directory,yes,known,Free listing
+Applegate,https://www.applegate.co.uk,UK,Europe,EN,Chemical/Industrial directory,freemium,known,UK industrial and B2B supplier directory; free basic listing
+BusinessMagnet,https://www.businessmagnet.co.uk,UK,Europe,EN,Supplier directory,freemium,known,UK B2B directory; free basic listing
+UK Small Business Directory,https://www.uksmallbusinessdirectory.co.uk,UK,Europe,EN,Startup/SME directory,freemium,known,Free basic listing
+MisterWhat UK,https://www.misterwhat.co.uk,UK,Europe,EN,Local business directory,yes,known,Free listing
+Opendi UK,https://www.opendi.co.uk,UK,Europe,EN,Local business directory,yes,known,Free listing
+Tuugo UK,https://www.tuugo.co.uk,UK,Europe,EN,Local business directory,yes,known,Free listing
+Lacartes,https://www.lacartes.com,UK,Europe,EN,Local business directory,yes,known,Free UK directory
+Fyple UK,https://www.fyple.co.uk,UK,Europe,EN,Local business directory,yes,known,Free listing
+Fyple,https://www.fyple.net,Pan-Europe,Europe,EN,Local business directory,yes,search,International version of Fyple; free listing
+192.com,https://www.192.com,UK,Europe,EN,Local business directory,freemium,known,Business search; free basic listing
+Yelp UK,https://www.yelp.co.uk,UK,Europe,EN,Maps/Reviews,yes,known,Free business page
+Bark,https://www.bark.com,UK,Europe,EN,Local business directory,freemium,known,Free profile; pay per lead
+Gumtree,https://www.gumtree.com,UK,Europe,EN,Classifieds,freemium,known,UK classifieds; some business categories paid
+Approved Business,https://www.approvedbusiness.co.uk,UK,Europe,EN,Local business directory,unconfirmed,known,UK directory
+My Local Services,https://www.mylocalservices.co.uk,UK,Europe,EN,Local business directory,unconfirmed,known,UK directory
+SpecifiedBy,https://www.specifiedby.com,UK,Europe,EN,Chemical/Industrial directory,unconfirmed,known,UK construction products directory; relevant for building lime
+Golden Pages,https://www.goldenpages.ie,Ireland,Europe,EN,Yellow pages,freemium,search,Ireland's yellow pages; free basic listing
+Cylex Ireland,https://www.cylex.ie,Ireland,Europe,EN,Local business directory,yes,search,Free listing
+Hotfrog Ireland,https://www.hotfrog.ie,Ireland,Europe,EN,Local business directory,yes,search,Free listing
+Bizlist,https://www.bizlist.ie,Ireland,Europe,EN,Local business directory,unconfirmed,search,Irish directory
+YourLocal,https://www.yourlocal.ie,Ireland,Europe,EN,Local business directory,unconfirmed,search,Irish directory
+Ireland YP,https://www.irelandyp.com,Ireland,Europe,EN,Yellow pages,unconfirmed,search,Irish yellow pages
+Local Directory,https://www.localdirectory.ie,Ireland,Europe,EN,Local business directory,unconfirmed,search,Irish directory
+MySheriff,https://www.mysheriff.ie,Ireland,Europe,EN,Local business directory,unconfirmed,search,Irish directory
+11890,https://www.11890.ie,Ireland,Europe,EN,Local business directory,unconfirmed,search,Irish directory enquiries listing
+Redbook,https://www.redbook.ie,Ireland,Europe,EN,Local business directory,unconfirmed,search,Irish directory
+Irish Business,https://www.irishbusiness.info,Ireland,Europe,EN,Local business directory,unconfirmed,search,Irish directory
+CityLocal,https://www.citylocal.ie,Ireland,Europe,EN,Local business directory,unconfirmed,search,Irish directory
+LocalSearch,https://www.localsearch.ie,Ireland,Europe,EN,Local business directory,unconfirmed,search,Irish directory
+Online Directories,https://www.onlinedirectories.ie,Ireland,Europe,EN,Local business directory,unconfirmed,search,Irish directory
+WhatsWhat,https://www.whatswhat.ie,Ireland,Europe,EN,Local business directory,unconfirmed,search,Irish directory
+Ireland Lookup,https://www.irelandlookup.com,Ireland,Europe,EN,Local business directory,unconfirmed,search,Irish directory
+Ireland24,https://www.ireland24.ie,Ireland,Europe,EN,Local business directory,unconfirmed,search,Irish local directory
+Yelp Ireland,https://www.yelp.ie,Ireland,Europe,EN,Maps/Reviews,yes,search,Free business page
+DoneDeal,https://www.donedeal.ie,Ireland,Europe,EN,Classifieds,freemium,known,Irish classifieds incl. farming
+Adverts.ie,https://www.adverts.ie,Ireland,Europe,EN,Classifieds,yes,known,Irish classifieds
+Gelbe Seiten,https://www.gelbeseiten.de,Germany,Europe,DE,Yellow pages,freemium,search,Free basic entry
+Das Örtliche,https://www.dasoertliche.de,Germany,Europe,DE,Yellow pages,freemium,search,Free basic entry (EUR 0)
+Das Telefonbuch,https://www.dastelefonbuch.de,Germany,Europe,DE,Yellow pages,freemium,search,Free basic entry
+11880.com,https://www.11880.com,Germany,Europe,DE,Local business directory,freemium,search,Free basic entry
+werkenntdenBESTEN,https://www.werkenntdenbesten.de,Germany,Europe,DE,Maps/Reviews,freemium,search,Free basic profile
+golocal,https://www.golocal.de,Germany,Europe,DE,Maps/Reviews,yes,search,Free listing
+Cylex Deutschland,https://www.cylex.de,Germany,Europe,DE,Local business directory,yes,search,Free basic listing
+KennstDuEinen,https://www.kennstdueinen.de,Germany,Europe,DE,Maps/Reviews,freemium,search,Free basic listing
+Branchenbuch Deutschland,https://www.branchenbuchdeutschland.de,Germany,Europe,DE,Local business directory,unconfirmed,search,German directory
+Lokale Auskunft,https://www.lokaleauskunft.de,Germany,Europe,DE,Local business directory,unconfirmed,search,German directory
+YellowMap,https://www.yellowmap.de,Germany,Europe,DE,Local business directory,yes,search,Free entry
+Stadtbranchenbuch,https://www.stadtbranchenbuch.com,Germany,Europe,DE,Local business directory,freemium,search,Free basic entry
+Hotfrog Deutschland,https://www.hotfrog.de,Germany,Europe,DE,Local business directory,yes,search,Free listing
+Unternehmensauskunft,https://www.unternehmensauskunft.com,Germany,Europe,DE,Local business directory,unconfirmed,search,German directory
+Branchenorte,https://www.branchenorte.de,Germany,Europe,DE,Local business directory,unconfirmed,search,German directory
+Deutsche Seiten,https://www.deutscheseiten.de,Germany,Europe,DE,Local business directory,unconfirmed,search,German directory
+Andoo,https://www.andoo.de,Germany,Europe,DE,Local business directory,unconfirmed,search,German directory
+Blaue Branchen,https://www.blaue-branchen.de,Germany,Europe,DE,Local business directory,unconfirmed,search,German directory
+Simple-Link,https://www.simple-link.de,Germany,Europe,DE,General web directory,unconfirmed,search,German web directory
+Webverzeichnis Webkatalog,https://en.webverzeichnis-webkatalog.de,Germany,Europe,DE/EN,General web directory,unconfirmed,search,German web catalogue
+Webkatalog Webverzeichnis,https://www.webkatalog-webverzeichnis.com,Germany,Europe,DE,General web directory,unconfirmed,search,German web catalogue
+Germany Business Hub,https://www.germanybusinesshub.com,Germany,Europe,EN,Local business directory,unconfirmed,search,English-language German directory
+Yelp Deutschland,https://www.yelp.de,Germany,Europe,DE,Maps/Reviews,yes,search,Free business page
+ProvenExpert,https://www.provenexpert.com,Germany,Europe,DE/EN,Maps/Reviews,freemium,search,Free tier review profile
+IndustryStock DE,https://www.industrystock.de,Germany,Europe,DE,Chemical/Industrial directory,freemium,known,German-language IndustryStock; free basic entry
+Marktplatz Mittelstand,https://www.marktplatz-mittelstand.de,Germany,Europe,DE,Startup/SME directory,freemium,known,SME B2B directory; free entry
+Kleinanzeigen,https://www.kleinanzeigen.de,Germany,Europe,DE,Classifieds,freemium,known,Germany's main classifieds; commercial ads with limits
+Quoka,https://www.quoka.de,Germany,Europe,DE,Classifieds,yes,known,Free classifieds
+markt.de,https://www.markt.de,Germany,Europe,DE,Classifieds,yes,known,Free classifieds
+Locanto Deutschland,https://www.locanto.de,Germany,Europe,DE,Classifieds,yes,search,Free classifieds
+Opendi Deutschland,https://www.opendi.de,Germany,Europe,DE,Local business directory,yes,known,Free listing
+FirmenABC,https://www.firmenabc.at,Austria,Europe,DE,Local business directory,yes,known,Free company entry
+Herold,https://www.herold.at,Austria,Europe,DE,Yellow pages,freemium,known,Austria's yellow pages; free basic
+willhaben,https://www.willhaben.at,Austria,Europe,DE,Classifieds,freemium,known,Austria's main classifieds
+Cylex Österreich,https://www.cylex.at,Austria,Europe,DE,Local business directory,yes,known,Free listing
+Opendi Österreich,https://www.opendi.at,Austria,Europe,DE,Local business directory,yes,known,Free listing
+Tupalo Österreich,https://www.tupalo.at,Austria,Europe,DE,Maps/Reviews,unconfirmed,search,Austrian review directory
+Yelp Österreich,https://www.yelp.at,Austria,Europe,DE,Maps/Reviews,yes,known,Free business page
+local.ch,https://www.local.ch,Switzerland,Europe,DE/FR/IT,Yellow pages,freemium,known,Swiss directory; free basic entry
+search.ch,https://www.search.ch,Switzerland,Europe,DE/FR/IT,Local business directory,freemium,known,Swiss directory; free basic entry
+help.ch,https://www.help.ch,Switzerland,Europe,DE/FR,Supplier directory,freemium,known,Swiss B2B company and product directory
+Moneyhouse,https://www.moneyhouse.ch,Switzerland,Europe,DE/FR,Business profile,freemium,known,Register-based company profiles
+Cylex Schweiz,https://www.cylex.ch,Switzerland,Europe,DE,Local business directory,yes,known,Free listing
+Opendi Schweiz,https://www.opendi.ch,Switzerland,Europe,DE,Local business directory,yes,known,Free listing
+tutti.ch,https://www.tutti.ch,Switzerland,Europe,DE/FR,Classifieds,yes,known,Swiss classifieds
+Swissfirms,https://www.swissfirms.ch,Switzerland,Europe,DE/FR/EN,Association directory,unconfirmed,known,Swiss chambers of commerce directory; mainly member firms
+Yelp Schweiz,https://www.yelp.ch,Switzerland,Europe,DE/FR,Maps/Reviews,yes,known,Free business page
+PagesJaunes,https://www.pagesjaunes.fr,France,Europe,FR,Yellow pages,freemium,search,Free basic listing
+118 712,https://www.118712.fr,France,Europe,FR,Yellow pages,freemium,search,PagesJaunes-linked directory
+118000,https://www.118000.fr,France,Europe,FR,Local business directory,freemium,search,Free listing
+Cylex France,https://www.cylex-france.fr,France,Europe,FR,Local business directory,yes,search,Free listing
+Hotfrog France,https://www.hotfrog.fr,France,Europe,FR,Local business directory,yes,search,Free listing
+Yelp France,https://www.yelp.fr,France,Europe,FR,Maps/Reviews,yes,search,Free business page
+Societe.com,https://www.societe.com,France,Europe,FR,Business profile,freemium,known,Register-based company profile
+Manageo,https://www.manageo.fr,France,Europe,FR,Business profile,unconfirmed,search,Company information directory
+Justacote,https://www.justacote.com,France,Europe,FR,Local business directory,freemium,known,Free basic listing
+leboncoin,https://www.leboncoin.fr,France,Europe,FR,Classifieds,freemium,known,Main French classifieds; pro accounts paid
+Vivastreet,https://www.vivastreet.com,France,Europe,FR,Classifieds,yes,known,Free classifieds
+123 Pages,https://www.123pages.fr,France,Europe,FR,Local business directory,unconfirmed,search,French directory
+Opendi France,https://www.opendi.fr,France,Europe,FR,Local business directory,yes,known,Free listing
+Tuugo France,https://www.tuugo.fr,France,Europe,FR,Local business directory,yes,known,Free listing
+Score3,https://www.score3.fr,France,Europe,FR,Local business directory,unconfirmed,search,French business directory
+Bilans Gratuits,https://www.bilansgratuits.fr,France,Europe,FR,Business profile,unconfirmed,search,Register-based company pages
+E-Pro Commerce,https://commerce.e-pro.fr,France,Europe,FR,Local business directory,unconfirmed,search,French business directory
+Coodoeil,https://www.coodoeil.fr,France,Europe,FR,Local business directory,unconfirmed,search,French directory
+Itraque,https://www.itraque.fr,France,Europe,FR,Local business directory,unconfirmed,search,French directory
+Allo Commerçants,https://www.allo-commercants.fr,France,Europe,FR,Local business directory,unconfirmed,search,French directory
+Local.fr,https://www.local.fr,France,Europe,FR,Local business directory,unconfirmed,search,French local directory
+Business Directory France,https://www.business-directory.fr,France,Europe,FR/EN,Local business directory,unconfirmed,search,French directory
+Dismoiou,https://www.dismoiou.fr,France,Europe,FR,Maps/Reviews,unconfirmed,search,French local reviews
+Voozici,https://www.voozici.fr,France,Europe,FR,Local business directory,unconfirmed,search,French directory
+Mappy Local Business,https://www.mappylocalbusiness.fr,France,Europe,FR,Maps/Reviews,unconfirmed,search,Listing on Mappy maps
+Pages d'Or / Gouden Gids,https://www.pagesdor.be,Belgium,Europe,FR/NL,Yellow pages,freemium,known,Belgium's yellow pages (also goudengids.be); free basic
+Cylex Belgie,https://www.cylex-belgie.be,Belgium,Europe,NL/FR,Local business directory,yes,known,Free listing
+Hotfrog Belgium,https://www.hotfrog.be,Belgium,Europe,NL/FR,Local business directory,yes,known,Free listing
+Trustlocal,https://www.trustlocal.be,Belgium,Europe,NL/FR,Maps/Reviews,freemium,known,Local services reviews
+2dehands / 2ememain,https://www.2dehands.be,Belgium,Europe,NL/FR,Classifieds,yes,known,Belgian classifieds
+Yelp Belgium,https://www.yelp.be,Belgium,Europe,NL/FR,Maps/Reviews,yes,known,Free business page
+De Telefoongids,https://www.detelefoongids.nl,Netherlands,Europe,NL,Yellow pages,freemium,search,Dutch yellow pages; free basic
+Cylex Bedrijvengids,https://www.cylex-bedrijvengids.nl,Netherlands,Europe,NL,Local business directory,yes,search,Free listing
+Hotfrog NL,https://www.hotfrog.nl,Netherlands,Europe,NL,Local business directory,yes,search,Free listing
+Opendi NL,https://www.opendi.nl,Netherlands,Europe,NL,Local business directory,yes,search,Free listing
+Tuugo NL,https://www.tuugo.nl,Netherlands,Europe,NL,Local business directory,yes,search,Free listing
+MisterWhat NL,https://www.misterwhat.nl,Netherlands,Europe,NL,Local business directory,yes,search,Free listing
+Tupalo NL,https://www.tupalo.nl,Netherlands,Europe,NL,Maps/Reviews,unconfirmed,search,Review directory
+Yelp NL,https://www.yelp.nl,Netherlands,Europe,NL,Maps/Reviews,yes,search,Free business page
+Marktplaats,https://www.marktplaats.nl,Netherlands,Europe,NL,Classifieds,freemium,known,Main Dutch classifieds
+Importers.com,https://www.importers.com,Netherlands,Europe,EN,Export/Trade portal,unconfirmed,search,Importer/exporter database
+GoedBegin,https://www.goedbegin.nl,Netherlands,Europe,NL,General web directory,unconfirmed,search,Dutch link directory
+LinkExplorer,https://www.linkexplorer.nl,Netherlands,Europe,NL,General web directory,unconfirmed,search,Dutch link directory
+Primalink,https://www.primalink.nl,Netherlands,Europe,NL,General web directory,unconfirmed,search,Dutch link directory
+Link-Ned,https://www.link-ned.nl,Netherlands,Europe,NL,General web directory,unconfirmed,search,Dutch link directory
+GratisAdviseurs,https://www.gratisadviseurs.nl,Netherlands,Europe,NL,Local business directory,unconfirmed,search,Dutch directory
+NetherlandsSeek,https://www.netherlandsseek.com,Netherlands,Europe,EN,General web directory,unconfirmed,search,Netherlands web directory
+Editus,https://www.editus.lu,Luxembourg,Europe,FR/DE,Yellow pages,freemium,known,Luxembourg's main directory; free basic
+Yellow.lu,https://www.yellow.lu,Luxembourg,Europe,FR,Yellow pages,unconfirmed,known,Luxembourg yellow pages
+Páginas Amarillas,https://www.paginasamarillas.es,Spain,Europe,ES,Yellow pages,freemium,known,Free basic listing
+QDQ,https://www.qdq.com,Spain,Europe,ES,Local business directory,freemium,known,Free basic listing
+11870,https://www.11870.com,Spain,Europe,ES,Maps/Reviews,yes,search,Free listing
+Hotfrog España,https://www.hotfrog.es,Spain,Europe,ES,Local business directory,yes,search,Free listing
+Infoisinfo,https://www.infoisinfo.es,Spain,Europe,ES,Local business directory,yes,known,Free listing
+Vulka,https://www.vulka.es,Spain,Europe,ES,Local business directory,yes,known,Free listing
+Opendi España,https://www.opendi.es,Spain,Europe,ES,Local business directory,yes,search,Free listing
+Tuugo España,https://www.tuugo.es,Spain,Europe,ES,Local business directory,yes,search,Free listing
+Yelp España,https://www.yelp.es,Spain,Europe,ES,Maps/Reviews,yes,search,Free business page
+SoloStocks,https://www.solostocks.com,Spain,Europe,ES,B2B marketplace,freemium,known,Spanish B2B marketplace; free basic seller account
+Interempresas,https://www.interempresas.net,Spain,Europe,ES,Chemical/Industrial directory,freemium,known,"Industrial portal with supplier guide (chemicals, construction, water)"
+Milanuncios,https://www.milanuncios.com,Spain,Europe,ES,Classifieds,freemium,known,Spanish classifieds
+Empresite,https://empresite.eleconomista.es,Spain,Europe,ES,Business profile,unconfirmed,known,Company directory by elEconomista
+Paxinas Galegas,https://www.paxinasgalegas.es,Spain,Europe,GL/ES,Local business directory,freemium,search,Galician directory
+Spain Business,https://www.spainbusiness.com,Spain,Europe,EN,Local business directory,unconfirmed,search,English-language Spain directory
+Business1st,https://www.business1st.es,Spain,Europe,ES/EN,Local business directory,unconfirmed,search,Spanish directory
+Opiname,https://www.opiname.es,Spain,Europe,ES,Maps/Reviews,unconfirmed,search,Spanish reviews directory
+Spanish Business Directory,https://www.spanishbusinessdirectory.com,Spain,Europe,EN,Local business directory,unconfirmed,search,English-language Spain directory
+Eye on Spain,https://www.eyeonspain.com,Spain,Europe,EN,Local business directory,unconfirmed,search,Expat portal with business directory
+Páginas Amarelas (PAI),https://www.pai.pt,Portugal,Europe,PT,Yellow pages,freemium,known,Portuguese yellow pages
+OLX Portugal,https://www.olx.pt,Portugal,Europe,PT,Classifieds,freemium,known,Classifieds
+CustoJusto,https://www.custojusto.pt,Portugal,Europe,PT,Classifieds,yes,known,Classifieds
+Portugalio,https://www.portugalio.com,Portugal,Europe,PT,Local business directory,unconfirmed,known,Portuguese business directory
+Racius,https://www.racius.com,Portugal,Europe,PT,Business profile,unconfirmed,known,Register-based company info
+Zaask,https://www.zaask.pt,Portugal,Europe,PT,Local business directory,freemium,known,"Services marketplace; free profile, pay per lead"
+Yelp Portugal,https://www.yelp.pt,Portugal,Europe,PT,Maps/Reviews,yes,known,Free business page
+PagineGialle,https://www.paginegialle.it,Italy,Europe,IT,Yellow pages,freemium,search,Free basic listing
+PagineBianche,https://www.paginebianche.it,Italy,Europe,IT,Yellow pages,freemium,search,Free basic listing
+Cylex Italia,https://www.cylex.it,Italy,Europe,IT,Local business directory,yes,search,Free listing
+Hotfrog Italia,https://www.hotfrog.it,Italy,Europe,IT,Local business directory,yes,search,Free listing
+Tuugo Italia,https://www.tuugo.it,Italy,Europe,IT,Local business directory,yes,search,Free listing
+Opendi Italia,https://www.opendi.it,Italy,Europe,IT,Local business directory,yes,search,Free listing
+MisterWhat Italy,https://italy.misterwhat.com,Italy,Europe,IT,Local business directory,yes,search,Free listing (misterwhat.com subdomain)
+Subito,https://www.subito.it,Italy,Europe,IT,Classifieds,freemium,known,Main Italian classifieds
+Bakeca,https://www.bakeca.it,Italy,Europe,IT,Classifieds,yes,search,Classifieds
+Elenco Aziende,https://www.elenco-aziende.com,Italy,Europe,IT,Local business directory,unconfirmed,search,Italian directory
+DalliDalli,https://www.dallidalli.it,Italy,Europe,IT,Local business directory,unconfirmed,search,Italian directory
+NelWeb,https://www.nelweb.biz,Italy,Europe,IT,Local business directory,unconfirmed,search,Italian directory
+ItalianWeb,https://www.italianweb.org,Italy,Europe,IT,General web directory,unconfirmed,search,Italian web directory
+Italy-Seek,https://www.italy-seek.com,Italy,Europe,EN/IT,General web directory,unconfirmed,search,Italy web directory
+Italy Web Directory,https://www.italywebdirectory.net,Italy,Europe,EN,General web directory,unconfirmed,search,Italy web directory
+Siti Gratis,https://www.siti-gratis.net,Italy,Europe,IT,General web directory,unconfirmed,search,Italian free web directory
+Eseguo,https://www.eseguo.it,Italy,Europe,IT,Local business directory,unconfirmed,search,Italian directory
+Yelp Italia,https://www.yelp.it,Italy,Europe,IT,Maps/Reviews,yes,search,Free business page
+ProntoPro,https://www.prontopro.it,Italy,Europe,IT,Local business directory,freemium,known,Services marketplace; pay per lead
+Χρυσός Οδηγός (xo.gr),https://www.xo.gr,Greece,Europe,EL,Yellow pages,freemium,known,Greek yellow pages; free basic
+vrisko.gr,https://www.vrisko.gr,Greece,Europe,EL,Yellow pages,freemium,known,Greek business directory; free basic
+11888,https://www.11888.gr,Greece,Europe,EL,Yellow pages,unconfirmed,known,Greek directory service (OTE)
+xe.gr,https://www.xe.gr,Greece,Europe,EL,Classifieds,freemium,known,Greek classifieds incl. business
+Bazaraki,https://www.bazaraki.com,Cyprus,Europe,EL/EN,Classifieds,yes,known,Cyprus classifieds incl. business & industrial
+FindIt Malta,https://www.findit.com.mt,Malta,Europe,EN,Yellow pages,freemium,known,Malta's business directory
+Yellow Malta,https://www.yellow.com.mt,Malta,Europe,EN,Yellow pages,unconfirmed,known,Malta directory
+MaltaPark,https://www.maltapark.com,Malta,Europe,EN,Classifieds,yes,known,Malta classifieds
+Panorama Firm,https://panoramafirm.pl,Poland,Europe,PL,Yellow pages,freemium,search,Free company card (dodaj firmę)
+PKT.pl,https://www.pkt.pl,Poland,Europe,PL,Yellow pages,freemium,search,Polish yellow pages; free registration
+Cylex Polska,https://www.cylex-polska.pl,Poland,Europe,PL,Local business directory,yes,known,Free listing
+Hotfrog Polska,https://www.hotfrog.pl,Poland,Europe,PL,Local business directory,yes,known,Free listing
+Opendi Polska,https://www.opendi.pl,Poland,Europe,PL,Local business directory,yes,known,Free listing
+OLX Polska,https://www.olx.pl,Poland,Europe,PL,Classifieds,freemium,known,Classifieds; business ads with limits
+aleo,https://aleo.com,Poland,Europe,PL/EN,B2B marketplace,freemium,search,Polish B2B platform and supplier base; free company profile
+Firmy.net,https://www.firmy.net,Poland,Europe,PL,Local business directory,freemium,known,Polish company directory
+Baza Firm,https://www.baza-firm.com.pl,Poland,Europe,PL,Local business directory,unconfirmed,known,Polish company directory
+Oferteo,https://www.oferteo.pl,Poland,Europe,PL,Local business directory,freemium,known,B2B/B2C services leads; free profile
+JakiWniosek katalog firm,https://jakiwniosek.pl,Poland,Europe,PL,Local business directory,unconfirmed,search,Company catalog with add-company page
+Sprzedajemy.pl,https://www.sprzedajemy.pl,Poland,Europe,PL,Classifieds,yes,known,Polish classifieds
+Gratka,https://www.gratka.pl,Poland,Europe,PL,Classifieds,freemium,known,Polish classifieds
+Yelp Polska,https://www.yelp.pl,Poland,Europe,PL,Maps/Reviews,yes,known,Free business page
+Flagma Polska,https://www.flagma.pl,Poland,Europe,PL,B2B marketplace,yes,known,Free B2B classifieds (Flagma network)
+Firmy.cz,https://www.firmy.cz,Czechia,Europe,CS,Local business directory,freemium,search,"Seznam's company directory; free basic entry, feeds Mapy.cz"
+Zlaté stránky,https://www.zlatestranky.cz,Czechia,Europe,CS,Yellow pages,freemium,known,Czech yellow pages; free basic
+Najisto.cz,https://najisto.centrum.cz,Czechia,Europe,CS,Local business directory,unconfirmed,known,Centrum company directory
+Bazoš.cz,https://www.bazos.cz,Czechia,Europe,CS,Classifieds,yes,known,Free classifieds
+Flagma Česko,https://www.flagma.cz,Czechia,Europe,CS,B2B marketplace,yes,known,"Free B2B classifieds (Flagma network); smaller Flagma country site, check activity before use"
+Zlaté stránky SK,https://www.zlatestranky.sk,Slovakia,Europe,SK,Yellow pages,freemium,known,Slovak yellow pages
+Zoznam firiem,https://firmy.zoznam.sk,Slovakia,Europe,SK,Local business directory,freemium,known,Free basic entry
+Azet katalóg,https://katalog.azet.sk,Slovakia,Europe,SK,General web directory,freemium,known,Slovak catalogue; free basic
+Bazoš.sk,https://www.bazos.sk,Slovakia,Europe,SK,Classifieds,yes,known,Free classifieds
+Arany Oldalak,https://www.aranyoldalak.hu,Hungary,Europe,HU,Yellow pages,freemium,known,Hungarian yellow pages
+Jófogás,https://www.jofogas.hu,Hungary,Europe,HU,Classifieds,yes,known,Hungarian classifieds
+Startlap,https://www.startlap.hu,Hungary,Europe,HU,General web directory,unconfirmed,known,Hungarian link portal
+Flagma Hungary,https://www.flagma.hu,Hungary,Europe,HU,B2B marketplace,yes,known,"Free B2B classifieds (Flagma network); smaller Flagma country site, check activity before use"
+Pagini Aurii,https://www.paginiaurii.ro,Romania,Europe,RO,Yellow pages,freemium,known,Romanian yellow pages
+OLX Romania,https://www.olx.ro,Romania,Europe,RO,Classifieds,freemium,known,Classifieds
+ListaFirme,https://www.listafirme.ro,Romania,Europe,RO,Business profile,unconfirmed,search,Register-based company data
+Termene,https://termene.ro,Romania,Europe,RO,Business profile,unconfirmed,search,Register-based company data
+Publi24,https://www.publi24.ro,Romania,Europe,RO,Classifieds,yes,known,Romanian classifieds
+LaJumate,https://lajumate.ro,Romania,Europe,RO,Classifieds,yes,known,Romanian classifieds
+Flagma Romania,https://www.flagma.ro,Romania,Europe,RO,B2B marketplace,yes,known,"Free B2B classifieds (Flagma network); smaller Flagma country site, check activity before use"
+Златни страници,https://www.goldenpages.bg,Bulgaria,Europe,BG,Yellow pages,freemium,known,Bulgarian yellow pages
+OLX Bulgaria,https://www.olx.bg,Bulgaria,Europe,BG,Classifieds,freemium,known,Classifieds
+Bazar.bg,https://bazar.bg,Bulgaria,Europe,BG,Classifieds,yes,known,Classifieds
+Flagma Bulgaria,https://www.flagma.bg,Bulgaria,Europe,BG,B2B marketplace,yes,known,"Free B2B classifieds (Flagma network); smaller Flagma country site, check activity before use"
+CompanyWall Croatia,https://www.companywall.hr,Croatia,Europe,HR,Business profile,freemium,search,Register-based business profiles; company can edit profile
+Njuškalo,https://www.njuskalo.hr,Croatia,Europe,HR,Classifieds,freemium,known,Croatian classifieds
+Poslovna.hr,https://www.poslovna.hr,Croatia,Europe,HR,Business profile,unconfirmed,known,Croatian business info
+Index Oglasi,https://www.index.hr/oglasi,Croatia,Europe,HR,Classifieds,yes,known,Classifieds on index.hr
+CompanyWall Serbia,https://www.companywall.rs,Serbia,Europe,SR,Business profile,freemium,known,Register-based business profiles
+011info,https://www.011info.com,Serbia,Europe,SR,Local business directory,freemium,known,Serbia business directory
+KupujemProdajem,https://www.kupujemprodajem.com,Serbia,Europe,SR,Classifieds,yes,known,Serbian classifieds
+Halo Oglasi,https://www.halooglasi.com,Serbia,Europe,SR,Classifieds,freemium,known,Serbian classifieds
+CompanyWall Bosnia,https://www.companywall.ba,Bosnia and Herzegovina,Europe,BS,Business profile,freemium,known,Register-based business profiles
+OLX Bosnia,https://www.olx.ba,Bosnia and Herzegovina,Europe,BS,Classifieds,yes,known,Classifieds
+CompanyWall Montenegro,https://www.companywall.me,Montenegro,Europe,ME,Business profile,freemium,known,Register-based business profiles
+CompanyWall Slovenia,https://www.companywall.si,Slovenia,Europe,SL,Business profile,freemium,known,Register-based business profiles
+Bizi.si,https://www.bizi.si,Slovenia,Europe,SL,Business profile,freemium,known,Slovenian business directory
+Najdi.si,https://www.najdi.si,Slovenia,Europe,SL,Local business directory,unconfirmed,known,Slovenian search portal with business listings
+iTIS,https://www.itis.si,Slovenia,Europe,SL,Yellow pages,freemium,known,Slovenian phone and business directory
+Bolha,https://www.bolha.com,Slovenia,Europe,SL,Classifieds,yes,known,Slovenian classifieds
+Pazar3,https://www.pazar3.mk,North Macedonia,Europe,MK,Classifieds,yes,known,Macedonian classifieds
+Reklama5,https://www.reklama5.mk,North Macedonia,Europe,MK,Classifieds,yes,known,Macedonian classifieds
+Zlatna Kniga,https://www.zk.mk,North Macedonia,Europe,MK,Yellow pages,unconfirmed,known,Macedonian yellow pages
+MerrJep,https://www.merrjep.al,Albania,Europe,SQ,Classifieds,yes,known,Albanian classifieds
+1182,https://www.1182.ee,Estonia,Europe,ET,Local business directory,freemium,known,Estonian business directory
+Inforegister,https://www.inforegister.ee,Estonia,Europe,ET,Business profile,unconfirmed,known,Register-based
+Okidoki,https://www.okidoki.ee,Estonia,Europe,ET,Classifieds,yes,known,Estonian classifieds
+Flagma Estonia,https://www.flagma.ee,Estonia,Europe,ET,B2B marketplace,yes,known,"Free B2B classifieds (Flagma network); smaller Flagma country site, check activity before use"
+1188.lv,https://www.1188.lv,Latvia,Europe,LV,Local business directory,freemium,known,Latvian directory
+Zelta Lapas,https://www.zl.lv,Latvia,Europe,LV,Yellow pages,freemium,known,Latvian yellow pages
+SS.com,https://www.ss.com,Latvia,Europe,LV/RU,Classifieds,yes,known,Latvian classifieds (ss.lv)
+Firmas.lv,https://www.firmas.lv,Latvia,Europe,LV,Business profile,unconfirmed,known,Latvian company info
+Flagma Latvia,https://www.flagma.lv,Latvia,Europe,LV,B2B marketplace,yes,known,"Free B2B classifieds (Flagma network); smaller Flagma country site, check activity before use"
+Rekvizitai,https://rekvizitai.vz.lt,Lithuania,Europe,LT,Business profile,freemium,known,Lithuanian company directory
+VisaLietuva,https://www.visalietuva.lt,Lithuania,Europe,LT,Local business directory,freemium,known,Lithuanian directory
+Skelbiu.lt,https://www.skelbiu.lt,Lithuania,Europe,LT,Classifieds,yes,known,Lithuanian classifieds
+Alio.lt,https://www.alio.lt,Lithuania,Europe,LT,Classifieds,yes,known,Lithuanian classifieds
+Flagma Lithuania,https://www.flagma.lt,Lithuania,Europe,LT,B2B marketplace,yes,known,"Free B2B classifieds (Flagma network); smaller Flagma country site, check activity before use"
+Hitta.se,https://www.hitta.se,Sweden,Europe,SV,Local business directory,freemium,known,Swedish directory; free basic
+Eniro,https://www.eniro.se,Sweden,Europe,SV,Yellow pages,freemium,known,Swedish directory; free basic
+Blocket,https://www.blocket.se,Sweden,Europe,SV,Classifieds,freemium,known,Swedish classifieds
+Reco,https://www.reco.se,Sweden,Europe,SV,Maps/Reviews,freemium,known,Reviews; free company profile
+Allabolag,https://www.allabolag.se,Sweden,Europe,SV,Business profile,unconfirmed,known,Register data
+Proff.se,https://www.proff.se,Sweden,Europe,SV,Business profile,freemium,known,Register-based profile
+Yelp Sverige,https://www.yelp.se,Sweden,Europe,SV,Maps/Reviews,yes,known,Free business page
+Gule Sider,https://www.gulesider.no,Norway,Europe,NO,Yellow pages,freemium,known,Norwegian yellow pages
+1881,https://www.1881.no,Norway,Europe,NO,Local business directory,freemium,known,Norwegian directory
+Proff.no,https://www.proff.no,Norway,Europe,NO,Business profile,freemium,known,Register-based profile
+FINN,https://www.finn.no,Norway,Europe,NO,Classifieds,freemium,known,Norwegian classifieds
+180.no,https://www.180.no,Norway,Europe,NO,Local business directory,unconfirmed,known,Norwegian directory
+Krak,https://www.krak.dk,Denmark,Europe,DA,Yellow pages,freemium,known,Danish directory
+De Gule Sider,https://www.degulesider.dk,Denmark,Europe,DA,Yellow pages,freemium,known,Danish yellow pages
+Proff.dk,https://www.proff.dk,Denmark,Europe,DA,Business profile,freemium,known,Register-based
+DBA,https://www.dba.dk,Denmark,Europe,DA,Classifieds,freemium,known,Danish classifieds
+118.dk,https://www.118.dk,Denmark,Europe,DA,Local business directory,unconfirmed,known,Danish directory
+Yelp Danmark,https://www.yelp.dk,Denmark,Europe,DA,Maps/Reviews,yes,known,Free business page
+Fonecta,https://www.fonecta.fi,Finland,Europe,FI,Yellow pages,freemium,known,Finnish directory
+Finder.fi,https://www.finder.fi,Finland,Europe,FI,Business profile,freemium,known,Finnish company directory
+Tori,https://www.tori.fi,Finland,Europe,FI,Classifieds,freemium,known,Finnish classifieds
+Já.is,https://ja.is,Iceland,Europe,IS,Local business directory,freemium,known,Icelandic directory
+1819,https://www.1819.is,Iceland,Europe,IS,Local business directory,unconfirmed,known,Icelandic directory
+Bland.is,https://bland.is,Iceland,Europe,IS,Classifieds,yes,known,Icelandic classifieds
+Prom.ua,https://prom.ua,Ukraine,CIS,UK/RU,B2B marketplace,unconfirmed,known,Ukrainian marketplace; mostly paid seller packages
+Flagma Ukraine,https://www.flagma.ua,Ukraine,CIS,UK/RU,B2B marketplace,yes,known,Free B2B classifieds; strong for industrial goods
+UA-Region,https://www.ua-region.com.ua,Ukraine,CIS,UK/RU,Local business directory,freemium,known,Ukrainian company catalogue
+OLX Ukraine,https://www.olx.ua,Ukraine,CIS,UK/RU,Classifieds,freemium,known,Classifieds
+Golden Pages Ukraine,https://www.goldenpages.ua,Ukraine,CIS,UK/RU,Yellow pages,unconfirmed,known,Ukrainian yellow pages
+Prozorro,https://prozorro.gov.ua,Ukraine,CIS,UK/EN,Export/Trade portal,unconfirmed,known,Public procurement; suppliers register via accredited platforms
+Flagma Russia,https://www.flagma.ru,Russia,CIS,RU,B2B marketplace,yes,known,Free B2B classifieds
+Yandex Business,https://yandex.ru/sprav/,Russia,CIS,RU,Maps/Reviews,yes,known,Free company card on Yandex Maps/Search
+2GIS Russia,https://2gis.ru,Russia,CIS,RU,Maps/Reviews,yes,known,Free company addition
+Avito,https://www.avito.ru,Russia,CIS,RU,Classifieds,freemium,known,Classifieds; business placement mostly paid
+Zoon,https://zoon.ru,Russia,CIS,RU,Maps/Reviews,freemium,known,Local business directory
+Spravker,https://www.spravker.ru,Russia,CIS,RU,Local business directory,unconfirmed,known,Russian business directory
+OrgPage,https://www.orgpage.ru,Russia,CIS,RU,Local business directory,yes,known,Free company addition
+SPR.ru,https://www.spr.ru,Russia,CIS,RU,Local business directory,yes,known,Russian company directory; free addition
+Yell.ru,https://www.yell.ru,Russia,CIS,RU,Maps/Reviews,freemium,known,Russian reviews directory
+Flamp,https://flamp.ru,Russia,CIS,RU,Maps/Reviews,yes,known,Reviews tied to 2GIS
+Supl.biz,https://supl.biz,Russia,CIS,RU,B2B marketplace,freemium,search,B2B orders platform; free registration
+B2B-Center,https://www.b2b-center.ru,Russia,CIS,RU,B2B marketplace,freemium,search,Procurement platform; free supplier registration
+Fabrikant,https://www.fabrikant.ru,Russia,CIS,RU,B2B marketplace,freemium,known,Procurement platform; free supplier registration
+Tender.Pro,https://www.tender.pro,Russia,CIS,RU,B2B marketplace,freemium,known,Procurement platform; free supplier registration
+Metaprom,https://www.metaprom.ru,Russia,CIS,RU,Chemical/Industrial directory,unconfirmed,known,Industrial portal with company catalogue
+Promportal,https://www.promportal.su,Russia,CIS,RU,Chemical/Industrial directory,unconfirmed,known,Industrial B2B portal
+Metalinfo,https://www.metalinfo.ru,Russia,CIS,RU,Chemical/Industrial directory,unconfirmed,known,Metals industry portal; steel-plant buyers
+Agroserver,https://agroserver.ru,Russia,CIS,RU,B2B marketplace,yes,known,Agricultural B2B board; free ads (agricultural lime)
+Stroyportal,https://www.stroyportal.ru,Russia,CIS,RU,Chemical/Industrial directory,unconfirmed,known,Construction portal with company catalogue
+Bizorg,https://bizorg.su,Russia,CIS,RU,B2B marketplace,yes,known,Free B2B board
+Youla,https://youla.ru,Russia,CIS,RU,Classifieds,unconfirmed,known,Classifieds
+Flagma Belarus,https://www.flagma.by,Belarus,CIS,RU,B2B marketplace,yes,known,Free B2B classifieds
+Deal.by,https://deal.by,Belarus,CIS,RU,B2B marketplace,unconfirmed,known,Belarus marketplace (Prom family)
+Kufar,https://www.kufar.by,Belarus,CIS,RU,Classifieds,freemium,known,Belarus classifieds
+Yellow Pages Belarus,https://www.yp.by,Belarus,CIS,RU,Yellow pages,unconfirmed,known,Belarus yellow pages
+Flagma Kazakhstan,https://www.flagma.kz,Kazakhstan,CIS,RU,B2B marketplace,yes,known,Free B2B classifieds
+Satu.kz,https://satu.kz,Kazakhstan,CIS,RU/KK,B2B marketplace,unconfirmed,known,Kazakh marketplace (Prom family)
+2GIS Kazakhstan,https://2gis.kz,Kazakhstan,CIS,RU/KK,Maps/Reviews,yes,known,Free company addition
+OLX Kazakhstan,https://www.olx.kz,Kazakhstan,CIS,RU/KK,Classifieds,freemium,known,Classifieds
+Market.kz,https://market.kz,Kazakhstan,CIS,RU,Classifieds,yes,known,Kazakh classifieds
+Yandex Business Kazakhstan,https://yandex.kz/sprav/,Kazakhstan,CIS,RU,Maps/Reviews,yes,search,Free company card; Yandex Business launched in Kazakhstan
+Samruk-Kazyna procurement,https://zakup.sk.kz,Kazakhstan,CIS,RU/KK,Export/Trade portal,unconfirmed,known,State holding procurement portal; supplier registration
+Golden Pages Uzbekistan,https://www.goldenpages.uz,Uzbekistan,CIS,RU/UZ,Yellow pages,unconfirmed,known,Uzbek yellow pages
+OLX Uzbekistan,https://www.olx.uz,Uzbekistan,CIS,RU/UZ,Classifieds,freemium,known,Classifieds
+2GIS Uzbekistan,https://2gis.uz,Uzbekistan,CIS,RU/UZ,Maps/Reviews,yes,known,Free company addition
+Flagma Uzbekistan,https://www.flagma.uz,Uzbekistan,CIS,RU,B2B marketplace,yes,known,Free B2B classifieds
+OrgInfo,https://www.orginfo.uz,Uzbekistan,CIS,RU/UZ,Business profile,unconfirmed,known,Register-based
+2GIS Kyrgyzstan,https://2gis.kg,Kyrgyzstan,CIS,RU,Maps/Reviews,yes,known,Free company addition
+Lalafo Kyrgyzstan,https://lalafo.kg,Kyrgyzstan,CIS,RU,Classifieds,yes,known,Classifieds
+Doska.kg,https://doska.kg,Kyrgyzstan,CIS,RU,Classifieds,yes,known,Classifieds
+Flagma Kyrgyzstan,https://www.flagma.kg,Kyrgyzstan,CIS,RU,B2B marketplace,yes,known,Free B2B classifieds
+Somon.tj,https://somon.tj,Tajikistan,CIS,RU/TG,Classifieds,yes,known,Classifieds
+Turkmenportal,https://turkmenportal.com,Turkmenistan,CIS,RU/TK,Local business directory,unconfirmed,known,News portal with company catalogue
+Tap.az,https://tap.az,Azerbaijan,CIS,AZ,Classifieds,yes,known,Classifieds
+Lalafo Azerbaijan,https://lalafo.az,Azerbaijan,CIS,AZ/RU,Classifieds,yes,known,Classifieds
+Yellow Pages Azerbaijan,https://www.yellowpages.az,Azerbaijan,CIS,AZ/EN,Yellow pages,unconfirmed,known,Azerbaijan directory
+Flagma Azerbaijan,https://www.flagma.az,Azerbaijan,CIS,RU,B2B marketplace,yes,known,Free B2B classifieds
+Yell.ge,https://www.yell.ge,Georgia,CIS,KA/EN,Yellow pages,unconfirmed,known,Georgian business directory
+SS.ge,https://ss.ge,Georgia,CIS,KA,Classifieds,yes,known,Classifieds
+MyMarket.ge,https://www.mymarket.ge,Georgia,CIS,KA,Classifieds,freemium,known,Classifieds
+Flagma Georgia,https://www.flagma.ge,Georgia,CIS,RU,B2B marketplace,yes,known,Free B2B classifieds
+Spyur,https://www.spyur.am,Armenia,CIS,HY/EN/RU,Yellow pages,freemium,known,Armenian business directory
+List.am,https://www.list.am,Armenia,CIS,HY,Classifieds,yes,known,Classifieds
+Flagma Armenia,https://www.flagma.am,Armenia,CIS,RU,B2B marketplace,yes,known,Free B2B classifieds
+999.md,https://999.md,Moldova,CIS,RO/RU,Classifieds,yes,known,Classifieds
+Makler.md,https://makler.md,Moldova,CIS,RO/RU,Classifieds,yes,known,Classifieds
+Yellow Pages Moldova,https://www.yellowpages.md,Moldova,CIS,RO/RU,Yellow pages,unconfirmed,known,Moldova directory
+Flagma Moldova,https://www.flagma.md,Moldova,CIS,RO/RU,B2B marketplace,yes,known,Free B2B classifieds
+Flagma Deutschland,https://www.flagma.de,Germany,Europe,DE,B2B marketplace,yes,known,"Free B2B classifieds (Flagma network); smaller Flagma country site, check activity before use"
+Flagma France,https://www.flagma.fr,France,Europe,FR,B2B marketplace,yes,known,"Free B2B classifieds (Flagma network); smaller Flagma country site, check activity before use"
+Flagma Italia,https://www.flagma.it,Italy,Europe,IT,B2B marketplace,yes,known,"Free B2B classifieds (Flagma network); smaller Flagma country site, check activity before use"
+Flagma España,https://www.flagma.es,Spain,Europe,ES,B2B marketplace,yes,known,"Free B2B classifieds (Flagma network); smaller Flagma country site, check activity before use"
+BT Phone Book,https://www.thephonebook.bt.com,UK,Europe,EN,Yellow pages,unconfirmed,known,BT business directory search
+Freeads,https://www.freeads.co.uk,UK,Europe,EN,Classifieds,yes,known,UK free classifieds
+Preloved,https://www.preloved.co.uk,UK,Europe,EN,Classifieds,freemium,known,UK classifieds
+ParuVendu,https://www.paruvendu.fr,France,Europe,FR,Classifieds,yes,known,French classifieds
+Secondamano,https://www.secondamano.it,Italy,Europe,IT,Classifieds,yes,known,Italian classifieds
+Speurders,https://www.speurders.nl,Netherlands,Europe,NL,Classifieds,yes,known,Dutch classifieds
+Besplatka,https://besplatka.ua,Ukraine,CIS,UK/RU,Classifieds,yes,known,Ukrainian free classifieds

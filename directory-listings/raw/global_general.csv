@@ -1,0 +1,170 @@
+name,url,country,region,language,category,free_listing,check,notes
+Google Business Profile,https://business.google.com,Global,Global,Multilingual,Maps/Reviews,yes,known,"Top priority: plant/office on Google Maps and Search; add products, photos, export markets"
+Bing Places for Business,https://www.bingplaces.com,Global,Global,Multilingual,Maps/Reviews,yes,known,"Free; can import Google profile; feeds Bing, Copilot and Microsoft maps"
+Apple Business Connect,https://businessconnect.apple.com,Global,Global,Multilingual,Maps/Reviews,yes,known,"Free; Apple Maps, Siri, Spotlight"
+OpenStreetMap,https://www.openstreetmap.org,Global,Global,Multilingual,Maps/Reviews,yes,known,"Add plant as a mapped feature; data reused by many map apps (Organic Maps, Mapcarta etc.)"
+Foursquare for Business,https://business.foursquare.com,Global,Global,Multilingual,Maps/Reviews,yes,known,Free claim; Foursquare places data feeds many apps and AI assistants
+Waze Map Editor,https://www.waze.com/editor,Global,Global,Multilingual,Maps/Reviews,yes,known,Add place via free map editor; Waze Ads are paid
+TomTom MapShare,https://www.tomtom.com/mapshare/tools/,Global,Global,Multilingual,Maps/Reviews,yes,known,Report missing place/POI free; TomTom data used in many car navs
+HERE WeGo,https://wego.here.com,Global,Global,Multilingual,Maps/Reviews,unconfirmed,known,"HERE map data used in car navs; old Map Creator retired, current free POI route not confirmed"
+Petal Maps (Huawei),https://www.petalmaps.com,Global,Global,Multilingual,Maps/Reviews,unconfirmed,known,Huawei phones' default map; merchant/place submission route not confirmed
+Yandex Business,https://yandex.com/sprav/,Global,Global,Russian/English,Maps/Reviews,yes,known,"Free organisation card on Yandex Maps; useful for Russia, CIS, Turkey buyers"
+2GIS,https://2gis.com,Global,Global,Multilingual,Maps/Reviews,yes,known,"Free organisation listing; strong in Russia, Kazakhstan, Central Asia, UAE, Iraq"
+Wikimapia,https://wikimapia.org,Global,Global,Multilingual,Maps/Reviews,yes,known,Free user-edited map; mark plant location
+Trustpilot,https://business.trustpilot.com,Global,Global,Multilingual,Maps/Reviews,freemium,known,Free business profile and review invites; paid plans for more
+Sitejabber (SmartCustomer),https://www.sitejabber.com,Global,Global,Multilingual,Maps/Reviews,freemium,search,Free business claim; list source says it now redirects to SmartCustomer
+ProvenExpert,https://www.provenexpert.com,Global,Global,Multilingual,Maps/Reviews,freemium,search,Free basic review profile; BrightLocal free international list
+Trustindex,https://www.trustindex.io,Global,Global,Multilingual,Maps/Reviews,freemium,known,Free plan for review widgets/profile
+Reviews.io,https://www.reviews.io,Global,Global,Multilingual,Maps/Reviews,unconfirmed,known,Company review profile; free tier not confirmed
+ResellerRatings,https://www.resellerratings.com,Global,Global,Multilingual,Maps/Reviews,unconfirmed,search,"Store/company review profile; retail focus, low B2B value"
+Yelp for Business,https://biz.yelp.com,Global,Global,Multilingual,Maps/Reviews,freemium,known,"Free claim in ~30 countries; consumer focus, low B2B value"
+Tupalo,https://www.tupalo.com,Global,Global,Multilingual,Maps/Reviews,unconfirmed,search,Listed in BrightLocal free international citations; liveness not checked
+ZeeMaps,https://www.zeemaps.com,Global,Global,Multilingual,Maps/Reviews,freemium,search,Create a free map with company locations; BrightLocal free international list
+Hotfrog,https://www.hotfrog.com,Global,Global,Multilingual,Local business directory,freemium,search,"Multi-country network (hotfrog.in, .co.uk etc.); free listing, paid Advantage plan"
+Brownbook,https://www.brownbook.net,Global,Global,Multilingual,Local business directory,yes,page-read,"Global; '44.6m businesses', FREE listing option"
+Find-us-here,https://www.find-us-here.com,US/UK/CA/AU/NZ,Global,Multilingual,Local business directory,yes,page-read,"Free; covers US, UK, CA, AU, NZ only"
+n49,https://www.n49.com,Canada,North America,English,Local business directory,freemium,search,"Free listing, paid from $10/mo; mainly Canada"
+Cybo,https://www.cybo.com,Global,Global,Multilingual,Local business directory,yes,search,Global business directory; on BrightLocal free international list; site blocked our fetch
+Infobel,https://www.infobel.com,Global,Global,Multilingual,Local business directory,freemium,search,Global multi-country directory; site blocked our fetch
+Lacartes,https://www.lacartes.com,Global,Global,Multilingual,Local business directory,yes,page-read,Free Lacartes Business Page; claims 248 countries
+Opendi,https://www.opendi.com,Global,Global,Multilingual,Local business directory,unconfirmed,page-read,Hub for ~40 country sites incl. opendi.in; free status not stated on hub
+Fyple,https://www.fyple.com,US/UK/CA/AU/NZ/IE/ZA,Global,Multilingual,Local business directory,yes,page-read,"Add business free; US, AU, CA, IE, NZ, ZA, UK"
+Place123,https://www.place123.net,Global,Global,Multilingual,Local business directory,unconfirmed,page-read,Live; 'Add Your Business Listing'; ~89 countries; free not stated
+ShowMeLocal,https://www.showmelocal.com,Global,Global,Multilingual,Local business directory,yes,page-read,'Join Now For Free'; ~40 countries
+2FindLocal,https://www.2findlocal.com,Global,Global,Multilingual,Local business directory,yes,page-read,'Submit free listing'; many countries
+EnrollBusiness,https://www.enrollbusiness.com,Global,Global,Multilingual,Local business directory,yes,search,Free multi-country listing; site blocked our fetch
+Infoisinfo,https://www.infoisinfo.com,Global,Global,Multilingual,Local business directory,unconfirmed,known,Multi-country directory; site did not respond to our fetch
+Bizidex,https://www.bizidex.com,Global,Global,Multilingual,Local business directory,unconfirmed,search,Listed as free directory; site blocked our fetch
+Storeboard,https://www.storeboard.com,Global,Global,Multilingual,Business profile,freemium,search,Free business network profile; on BrightLocal free international list
+APSense,https://www.apsense.com,Global,Global,Multilingual,Business profile,freemium,search,Business social network with free profile; BrightLocal free international list
+Ailoq,https://www.ailoq.com,Global,Global,Multilingual,Local business directory,unconfirmed,page-read,Live directory; free listing not stated
+Zumvu,https://www.zumvu.com,Global,Global,Multilingual,Business profile,freemium,page-read,'Free to start'; business profile pages
+GlobalCatalog,https://www.globalcatalog.com,Global,Global,Multilingual,Local business directory,unconfirmed,search,Global company catalogue on BrightLocal citation list; site blocked our fetch
+iGlobal,https://www.iglobal.co,Global,Global,Multilingual,Local business directory,unconfirmed,search,Global directory on BrightLocal list; page empty on fetch
+Foreign-Trade.com,https://www.foreign-trade.com,Global,Global,Multilingual,Export/Trade portal,yes,page-read,Free supplier web page/showcase for exporters
+AboutUs,https://www.aboutus.com,Global,Global,Multilingual,General web directory,unconfirmed,page-read,"Live; owner plans exist, free edit not confirmed"
+Bizcommunity,https://www.bizcommunity.com,South Africa,Africa,English,Business profile,unconfirmed,search,African business news with company pages; useful for Africa lime buyers
+Locanto,https://www.locanto.com,Global,Global,Multilingual,Classifieds,yes,page-read,Free classified ads in many countries; old Yalwa directory now redirects here
+Crunchbase,https://www.crunchbase.com,Global,Global,Multilingual,Business profile,freemium,known,Free company profile; Pro is paid
+Owler,https://www.owler.com,Global,Global,Multilingual,Business profile,freemium,known,Claim/edit company profile free
+ZoomInfo,https://www.zoominfo.com,Global,Global,Multilingual,Business profile,freemium,search,Free claim/update of company profile; data used by B2B sales teams
+Apollo.io,https://www.apollo.io,Global,Global,Multilingual,Business profile,freemium,search,Free claim; B2B buyer prospecting database
+Dun & Bradstreet (D-U-N-S),https://www.dnb.com,Global,Global,Multilingual,Business profile,freemium,search,"D-U-N-S number and basic profile; free route varies by country, paid expedites; credibility with intl buyers"
+PitchBook,https://pitchbook.com,Global,Global,Multilingual,Business profile,unconfirmed,known,Companies can request profile updates; free route not confirmed
+Wikidata,https://www.wikidata.org,Global,Global,Multilingual,Business profile,yes,known,Free structured item; notability rules apply; feeds knowledge panels
+Kompass,https://www.kompass.com,Global,Global,Multilingual,Supplier directory,freemium,known,"Global B2B company directory; free basic listing, paid boosts"
+PR.com,https://www.pr.com,Global,Global,Multilingual,Business profile,freemium,page-read,Free account/company directory profile; press releases paid
+UN Global Marketplace (UNGM),https://www.ungm.org,Global,Global,Multilingual,Supplier directory,freemium,known,Free basic supplier registration for UN agencies; tenders alerts paid
+SAP Business Network (Ariba Discovery),https://www.ariba.com,Global,Global,Multilingual,Supplier directory,freemium,known,Free standard supplier account; buyers post RFQs
+Tradeshift,https://tradeshift.com,Global,Global,Multilingual,Supplier directory,freemium,known,Free supplier account on e-invoicing/procurement network
+Coupa Supplier Portal,https://supplier.coupahost.com,Global,Global,Multilingual,Supplier directory,freemium,known,"Free for suppliers, normally via buyer invite"
+eco-web Green Pages,https://www.eco-web.com,Global,Global,Multilingual,Supplier directory,unconfirmed,page-read,"Global environmental technology directory; Join link, free status not stated"
+EcoHubMap,https://www.ecohubmap.com,Global,Global,Multilingual,Supplier directory,unconfirmed,page-read,"Sustainability business map, 200+ countries; 'Create company page', free not stated"
+F6S,https://www.f6s.com,Global,Global,Multilingual,Startup/SME directory,yes,known,Free company profile
+Gust,https://gust.com,Global,Global,Multilingual,Startup/SME directory,freemium,search,Free startup/company profile
+StartUs,https://www.startus.cc,Global,Global,Multilingual,Startup/SME directory,unconfirmed,search,European startup network; site did not respond to our fetch
+Startup Ranking,https://www.startupranking.com,Global,Global,Multilingual,Startup/SME directory,yes,search,Free company profile
+Product Hunt,https://www.producthunt.com,Global,Global,Multilingual,Startup/SME directory,yes,known,"Free launches; tech products, low relevance for lime"
+Alignable,https://www.alignable.com,US/Canada,North America,English,Startup/SME directory,freemium,search,"Small-business network, US/Canada focus"
+Google Search Console,https://search.google.com/search-console,Global,Global,Multilingual,General web directory,yes,known,Search engine site submission (not a directory); submit sitemap incl. all language versions
+Bing Webmaster Tools,https://www.bing.com/webmasters,Global,Global,Multilingual,General web directory,yes,known,"Search engine submission; also covers Yahoo, DuckDuckGo, Copilot; supports IndexNow"
+Yandex Webmaster,https://webmaster.yandex.com,Global,Global,Multilingual,General web directory,yes,known,Search engine submission for Russia/CIS
+Naver Search Advisor,https://searchadvisor.naver.com,South Korea,Asia,Korean,General web directory,yes,known,Search engine submission for South Korea
+Baidu Search Resource Platform,https://ziyuan.baidu.com,China,Asia,Chinese,General web directory,yes,known,Search engine submission for China; Chinese account needed
+Curlie,https://curlie.org,Global,Global,Multilingual,General web directory,yes,page-read,"Successor to DMOZ; free suggestion, slow volunteer review"
+Cipinet,https://www.cipinet.com,Global,Global,Multilingual,General web directory,freemium,page-read,'free or paid options'
+SoMuch,https://www.somuch.com,Global,Global,Multilingual,General web directory,freemium,page-read,Free link submission; paid upgrades
+247WebDirectory,https://www.247webdirectory.com,Global,Global,Multilingual,General web directory,freemium,page-read,'Submitting your own listing is free'; paid option
+ProLink Directory,https://www.prolinkdirectory.com,Global,Global,Multilingual,General web directory,freemium,page-read,Free directory submission option
+Site Promotion Directory,https://www.sitepromotiondirectory.com,Global,Global,Multilingual,General web directory,yes,page-read,Describes itself as free web directory
+ExactSeek,https://www.exactseek.com,Global,Global,Multilingual,General web directory,freemium,page-read,"Free, featured and paid inclusion"
+Jayde,https://www.jayde.com,Global,Global,Multilingual,General web directory,yes,page-read,'Add your business free'
+Gimpsy,https://www.gimpsy.com,Global,Global,Multilingual,General web directory,freemium,page-read,Free submission plus paid options
+WorldWeb Directory,https://www.worldweb-directory.com,Global,Global,Multilingual,General web directory,yes,page-read,"Free listing with logo, description, hours"
+9Sites,https://www.9sites.net,Global,Global,Multilingual,General web directory,freemium,page-read,Free listing plus paid premium
+TSection,https://www.tsection.com,Global,Global,Multilingual,General web directory,freemium,page-read,Free and paid listings
+GainWeb,https://www.gainweb.org,Global,Global,Multilingual,General web directory,yes,page-read,'Submit your links for free'
+Sites Web Directory,https://www.siteswebdirectory.com,Global,Global,Multilingual,General web directory,yes,page-read,'Our free web directory'
+BusyBits,https://www.busybits.com,Global,Global,Multilingual,General web directory,freemium,page-read,Free and paid submissions
+Submission Web Directory,https://www.submissionwebdirectory.com,Global,Global,Multilingual,General web directory,unconfirmed,page-read,"Live; calls itself free web directory, fee policy not stated"
+Viesearch,https://www.viesearch.com,Global,Global,Multilingual,General web directory,unconfirmed,page-read,"Live; has Submit link, fee not stated"
+ABC Directory,https://www.abc-directory.com,Global,Global,Multilingual,General web directory,unconfirmed,page-read,Titled Free Web Directory; fee not confirmed
+Promote Business Directory,https://www.promotebusinessdirectory.com,Global,Global,Multilingual,General web directory,unconfirmed,page-read,Live; fee not stated
+Marketing Internet Directory,https://www.marketinginternetdirectory.com,Global,Global,Multilingual,General web directory,unconfirmed,page-read,Live; fee not stated
+High Rank Directory,https://www.highrankdirectory.com,Global,Global,Multilingual,General web directory,unconfirmed,page-read,Live; fee not stated
+W3Catalog,https://www.w3catalog.com,Global,Global,Multilingual,General web directory,unconfirmed,page-read,Live; fee not stated
+Directory-Free,https://www.directory-free.com,Global,Global,Multilingual,General web directory,unconfirmed,page-read,Live; calls itself free web directory
+One Million Directory,https://www.onemilliondirectory.com,Global,Global,Multilingual,General web directory,unconfirmed,page-read,"Live, 67k listings; fee not stated"
+Directory World,https://www.directoryworld.net,Global,Global,Multilingual,General web directory,unconfirmed,page-read,"Live, 17k listings; fee not stated"
+ShowMySites,https://www.showmysites.com,Global,Global,Multilingual,General web directory,unconfirmed,page-read,Live; has pricing page
+NavFolders,https://www.navfolders.com,Global,Global,Multilingual,General web directory,unconfirmed,page-read,Live; has pricing page
+WebSquash,https://www.websquash.com,Global,Global,Multilingual,General web directory,unconfirmed,page-read,Free search engine submission offered; directory status unclear
+Pegasus Directory,https://www.pegasusdirectory.com,Global,Global,Multilingual,General web directory,unconfirmed,page-read,"Live; Add Listing link, fee not stated"
+AbiLogic,https://www.abilogic.com,Global,Global,Multilingual,General web directory,unconfirmed,page-read,Live; some listings appear paid
+LinkCentre,https://www.linkcentre.com,Global,Global,Multilingual,General web directory,freemium,page-read,Submit Website plus Upgrade option; BrightLocal free list
+A List Directory,https://www.alistdirectory.com,Global,Global,Multilingual,General web directory,unconfirmed,search,Listed as free; site blocked our fetch
+Blogarama,https://www.blogarama.com,Global,Global,Multilingual,General web directory,yes,page-read,'Submit your blog for free'; needs a company blog
+PRLog,https://www.prlog.org,Global,Global,Multilingual,Business profile,yes,page-read,Press release site: free releases and free press room
+PRFree,https://www.prfree.org,Global,Global,Multilingual,Business profile,yes,page-read,Press release site: free to publish
+IssueWire,https://www.issuewire.com,Global,Global,Multilingual,Business profile,freemium,page-read,Press release site: first release free
+1888PressRelease,https://www.1888pressrelease.com,Global,Global,Multilingual,Business profile,freemium,page-read,"Press release site: free submission, premium tiers"
+Newswire Today,https://www.newswiretoday.com,Global,Global,Multilingual,Business profile,freemium,page-read,Press release site: free submission
+openPR,https://www.openpr.com,Global,Global,Multilingual,Business profile,freemium,search,Press release site: one free release every 30 days (per list)
+EIN Presswire,https://www.einpresswire.com,Global,Global,Multilingual,Business profile,freemium,search,Press release site: free limited distribution
+24-7 Press Release,https://www.24-7pressrelease.com,Global,Global,Multilingual,Business profile,freemium,search,Press release site: free basic tier
+Press Release Point,https://www.pressreleasepoint.com,Global,Global,Multilingual,Business profile,unconfirmed,page-read,"Press release site: live, free posting not stated"
+Newswire.com,https://www.newswire.com,Global,Global,Multilingual,Business profile,unconfirmed,search,Press release site: free tier reported limited
+Online PR Media,https://www.onlineprmedia.com,Global,Global,Multilingual,Business profile,freemium,search,Press release site: free basic submission
+LinkedIn Company Page,https://www.linkedin.com,Global,Global,Multilingual,Social profile,yes,known,Top B2B channel; company page plus showcase pages per product
+Facebook Page,https://www.facebook.com,Global,Global,Multilingual,Social profile,yes,known,Business page; reviews; Marketplace B2B low
+Instagram (business account),https://www.instagram.com,Global,Global,Multilingual,Social profile,yes,known,Plant/product visuals
+X (Twitter),https://x.com,Global,Global,Multilingual,Social profile,yes,known,Company profile
+YouTube channel,https://www.youtube.com,Global,Global,Multilingual,Social profile,yes,known,"Plant tours, product/process videos; strong for search"
+Pinterest Business,https://business.pinterest.com,Global,Global,Multilingual,Social profile,yes,known,Free business account; product images link to site
+TikTok,https://www.tiktok.com,Global,Global,Multilingual,Social profile,yes,known,Free profile; low B2B value
+Threads,https://www.threads.net,Global,Global,Multilingual,Social profile,yes,known,Free profile
+Bluesky,https://bsky.app,Global,Global,Multilingual,Social profile,yes,known,Free profile
+Mastodon,https://mastodon.social,Global,Global,Multilingual,Social profile,yes,known,Free profile
+Reddit,https://www.reddit.com,Global,Global,Multilingual,Social profile,yes,known,Free profile; follow subreddit self-promotion rules
+Quora (profile and Spaces),https://www.quora.com,Global,Global,Multilingual,Social profile,yes,known,Answer lime/chemical questions; create a company Space
+Medium,https://medium.com,Global,Global,Multilingual,Social profile,yes,known,Publish technical articles linking to site
+Tumblr,https://www.tumblr.com,Global,Global,Multilingual,Social profile,yes,known,Free blog/profile
+VK,https://vk.com,Global,Global,Multilingual,Social profile,yes,known,Free community page; Russia/CIS
+Telegram channel,https://telegram.org,Global,Global,Multilingual,Social profile,yes,known,Free channel for buyer updates
+WhatsApp Business,https://business.whatsapp.com,Global,Global,Multilingual,Social profile,yes,known,Free app with business profile and catalogue
+XING,https://www.xing.com,Global,Global,Multilingual,Social profile,freemium,known,Company profile; DACH region
+Flickr,https://www.flickr.com,Global,Global,Multilingual,Social profile,freemium,known,Photo profile; free tier
+Vimeo,https://vimeo.com,Global,Global,Multilingual,Social profile,freemium,known,Video profile; free tier
+Dailymotion,https://www.dailymotion.com,Global,Global,Multilingual,Social profile,yes,known,Video channel
+SlideShare,https://www.slideshare.net,Global,Global,Multilingual,Social profile,yes,known,Upload product brochures/specs
+Issuu,https://issuu.com,Global,Global,Multilingual,Social profile,freemium,known,Publish catalogues; free tier
+Scribd,https://www.scribd.com,Global,Global,Multilingual,Social profile,yes,known,Upload documents
+Yumpu,https://www.yumpu.com,Global,Global,Multilingual,Social profile,freemium,known,Flip-book catalogues
+Calameo,https://www.calameo.com,Global,Global,Multilingual,Social profile,freemium,known,Flip-book catalogues
+FlipHTML5,https://fliphtml5.com,Global,Global,Multilingual,Social profile,freemium,known,Flip-book catalogues
+AnyFlip,https://anyflip.com,Global,Global,Multilingual,Social profile,freemium,known,Flip-book catalogues
+Flipsnack,https://www.flipsnack.com,Global,Global,Multilingual,Social profile,freemium,known,Flip-book catalogues
+Speaker Deck,https://speakerdeck.com,Global,Global,Multilingual,Social profile,yes,known,Presentation sharing
+Internet Archive,https://archive.org,Global,Global,Multilingual,Social profile,yes,known,Upload brochures/data sheets
+about.me,https://about.me,Global,Global,Multilingual,Social profile,freemium,known,One-page profile
+Gravatar,https://gravatar.com,Global,Global,Multilingual,Social profile,yes,known,Profile
+Linktree,https://linktr.ee,Global,Global,Multilingual,Social profile,freemium,known,Link-in-bio page
+Google Sites,https://sites.google.com,Global,Global,Multilingual,Social profile,yes,known,Free mini-site e.g. per language/market
+Blogger,https://www.blogger.com,Global,Global,Multilingual,Social profile,yes,known,Free blog
+WordPress.com,https://wordpress.com,Global,Global,Multilingual,Social profile,freemium,known,Free blog
+Substack,https://substack.com,Global,Global,Multilingual,Social profile,yes,known,Newsletter for buyers
+HubPages,https://hubpages.com,Global,Global,Multilingual,Social profile,yes,known,Articles
+Vocal Media,https://vocal.media,Global,Global,Multilingual,Social profile,freemium,known,Articles
+LiveJournal,https://www.livejournal.com,Global,Global,Multilingual,Social profile,yes,known,Blog; popular in Russia/CIS
+Scoop.it,https://www.scoop.it,Global,Global,Multilingual,Social profile,freemium,known,Content curation
+Flipboard,https://flipboard.com,Global,Global,Multilingual,Social profile,yes,known,Magazine curation
+Diigo,https://www.diigo.com,Global,Global,Multilingual,Social profile,freemium,known,Social bookmarking
+Pearltrees,https://www.pearltrees.com,Global,Global,Multilingual,Social profile,freemium,known,Social bookmarking
+Wakelet,https://wakelet.com,Global,Global,Multilingual,Social profile,yes,search,Content collections
+BizSugar,https://www.bizsugar.com,Global,Global,Multilingual,Social profile,yes,search,Small-business social bookmarking
+Behance,https://www.behance.net,Global,Global,Multilingual,Social profile,yes,known,Portfolio; low relevance
+Snapchat,https://www.snapchat.com,Global,Global,Multilingual,Social profile,yes,known,Public profile; low B2B value
+MeWe,https://mewe.com,Global,Global,Multilingual,Social profile,yes,search,Profile; low B2B value
+Rumble,https://rumble.com,Global,Global,Multilingual,Social profile,yes,search,Video channel; low B2B value
+PowerShow,https://www.powershow.com,Global,Global,Multilingual,Social profile,yes,search,Presentation sharing
+SlideServe,https://www.slideserve.com,Global,Global,Multilingual,Social profile,yes,search,Presentation sharing

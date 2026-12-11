@@ -1,0 +1,255 @@
+name,url,country,region,language,category,free_listing,check,notes
+Thomasnet,https://www.thomasnet.com,USA,North America,English,Supplier directory,freemium,known,Free basic supplier listing; mainly North American suppliers; paid ads
+MacRAE's Blue Book,https://www.macraesbluebook.com,USA,North America,English,Supplier directory,freemium,search,Free basic industrial listing per FAQ
+IndustryNet,https://www.industrynet.com,USA,North America,English,Supplier directory,freemium,search,Claim free listing; industrial sourcing
+Manufacturing Tomorrow Company Directory,https://manufacturingtomorrow.com/company_directory.php,USA,North America,English,Supplier directory,yes,search,Free company registration form
+GlobalSpec / Engineering360,https://www.globalspec.com,USA,North America,English,Supplier directory,freemium,known,Engineering supplier catalog; basic listing free
+Plant Engineering Manufacturing Yellow Pages,https://www.plantengineering.com/manufacturing-yellow-pages,USA,North America,English,Chemical/Industrial directory,unconfirmed,search,Industrial suppliers directory
+The Fabricator Directory,https://www.thefabricator.com/directory,USA,North America,English,Chemical/Industrial directory,freemium,search,Metal fabrication supplier directory
+IQS Directory,https://www.iqsdirectory.com,USA,North America,English,Supplier directory,unconfirmed,known,Industrial quick search; mostly paid placement
+Knowde,https://www.knowde.com,USA,North America,English,Chemical/Industrial directory,freemium,known,Chemical/ingredient marketplace; free supplier storefront
+Chemical Sources International,https://www.chemsources.com,USA,North America,English,Chemical/Industrial directory,unconfirmed,known,Chemical supplier directory
+ChemIndustry.com,https://www.chemindustry.com,USA,North America,English,Chemical/Industrial directory,unconfirmed,known,Chemical industry directory
+Chemical Online,https://www.chemicalonline.com,USA,North America,English,Chemical/Industrial directory,unconfirmed,known,Vertical portal with supplier profiles
+Water Online,https://www.wateronline.com,USA,North America,English,Chemical/Industrial directory,unconfirmed,known,Water/wastewater supplier profiles
+Water Technology Buyers Guide,https://www.watertechonline.com,USA,North America,English,Chemical/Industrial directory,unconfirmed,known,Water treatment buyers guide
+WaterWorld,https://www.waterworld.com,USA,North America,English,Chemical/Industrial directory,unconfirmed,known,Water industry buyers guide
+Pit & Quarry Buyers Guide,https://www.pitandquarry.com,USA,North America,English,Chemical/Industrial directory,unconfirmed,known,Aggregates/lime industry media
+Rock Products,https://www.rockproducts.com,USA,North America,English,Chemical/Industrial directory,unconfirmed,known,Aggregates and lime industry media
+ForConstructionPros Directory,https://www.forconstructionpros.com,USA,North America,English,Chemical/Industrial directory,freemium,known,Construction supplier directory
+ARCAT,https://www.arcat.com,USA,North America,English,Chemical/Industrial directory,unconfirmed,known,Building products manufacturer directory
+PaperIndex,https://www.paperindex.com,USA,North America,English,B2B marketplace,freemium,known,Pulp & paper marketplace; free supplier listing
+Engineering & Mining Journal,https://www.e-mj.com,USA,North America,English,Chemical/Industrial directory,unconfirmed,known,Mining media with buyers guide
+Chemical Processing,https://www.chemicalprocessing.com,USA,North America,English,Chemical/Industrial directory,unconfirmed,known,Chemical processing media and supplier guide
+MFG.com,https://www.mfg.com,USA,North America,English,B2B marketplace,freemium,known,Manufacturing sourcing marketplace
+Manta,https://www.manta.com,USA,North America,English,Local business directory,freemium,search,Top US citation; US address expected
+Yellowpages.com,https://www.yellowpages.com,USA,North America,English,Yellow pages,freemium,search,US address required
+Superpages,https://www.superpages.com,USA,North America,English,Yellow pages,freemium,search,US address required; Thryv network
+Yelp,https://www.yelp.com,USA,North America,English,Maps/Reviews,yes,search,Free business page; local address
+BBB,https://www.bbb.org,USA,North America,English,Business profile,freemium,search,Free profile; accreditation paid; US/Canada address
+ChamberofCommerce.com,https://www.chamberofcommerce.com,USA,North America,English,Local business directory,freemium,search,Free listing; US address
+MerchantCircle,https://www.merchantcircle.com,USA,North America,English,Local business directory,yes,search,US local address
+Best of the Web Local,https://local.botw.org,USA,North America,English,General web directory,unconfirmed,search,Mostly paid
+Opendi USA,https://www.opendi.us,USA,North America,English,Local business directory,yes,search,Free listing
+Hotfrog USA,https://www.hotfrog.com,USA,North America,English,Local business directory,yes,search,Free listing
+Brownbook,https://www.brownbook.net,USA,North America,English,Local business directory,yes,search,Global free directory
+Cylex USA,https://www.cylex-usa.com,USA,North America,English,Local business directory,yes,search,Free listing; US address
+InsiderPages,https://www.insiderpages.com,USA,North America,English,Maps/Reviews,yes,search,US local address
+EZlocal,https://www.ezlocal.com,USA,North America,English,Local business directory,freemium,search,US address
+CitySquares,https://www.citysquares.com,USA,North America,English,Local business directory,yes,search,US local address
+2FindLocal,https://www.2findlocal.com,USA,North America,English,Local business directory,yes,search,US/Canada
+Fyple USA,https://www.fyple.com,USA,North America,English,Local business directory,yes,search,Free listing
+Tuugo USA,https://www.tuugo.us,USA,North America,English,Local business directory,yes,search,Free listing
+BizVotes,https://www.bizvotes.com,USA,North America,English,Maps/Reviews,yes,search,US address
+n49,https://www.n49.com,Canada,North America,English,Maps/Reviews,yes,search,Canada/US listings
+GetFave,https://www.getfave.com,USA,North America,English,Local business directory,yes,search,US local
+eLocal,https://www.elocal.com,USA,North America,English,Local business directory,freemium,search,US local
+B2B Yellowpages,https://www.b2byellowpages.com,USA,North America,English,Yellow pages,yes,search,B2B-focused yellow pages
+MyHuckleberry,https://www.myhuckleberry.com,USA,North America,English,Local business directory,yes,search,US local
+SaleSpider,https://www.salespider.com,USA,North America,English,Startup/SME directory,yes,search,SMB network profile
+ShowMeLocal,https://www.showmelocal.com,USA,North America,English,Local business directory,yes,search,US local
+Yasabe,https://www.yasabe.com,USA,North America,English,Local business directory,yes,search,US local
+Citysearch,https://www.citysearch.com,USA,North America,English,Local business directory,unconfirmed,search,Legacy CityGrid; US
+MapQuest,https://www.mapquest.com,USA,North America,English,Maps/Reviews,unconfirmed,search,Fed by data aggregators
+Local.com,https://www.local.com,USA,North America,English,Local business directory,unconfirmed,search,US local
+DexKnows,https://www.dexknows.com,USA,North America,English,Yellow pages,unconfirmed,search,Thryv network
+Data Axle Local Listings,https://local-listings.data-axle.com,USA,North America,English,Business profile,yes,search,Data aggregator; feeds many US sites
+Dun & Bradstreet (D-U-N-S),https://www.dnb.com,USA,North America,English,Business profile,yes,known,Free D-U-N-S number lookup/request; global
+Foursquare,https://foursquare.com,USA,North America,English,Maps/Reviews,yes,search,Global POI data
+Bing Places,https://www.bingplaces.com,USA,North America,English,Maps/Reviews,yes,search,Global; free
+Google Business Profile,https://business.google.com,USA,North America,English,Maps/Reviews,yes,search,Global; needs physical address or service area
+Apple Business Connect,https://businessconnect.apple.com,USA,North America,English,Maps/Reviews,yes,search,Global; free
+Nextdoor Business,https://business.nextdoor.com,USA,North America,English,Local business directory,yes,search,US/Canada local
+Alignable,https://www.alignable.com,USA,North America,English,Startup/SME directory,yes,known,SMB network US/Canada
+Crunchbase,https://www.crunchbase.com,USA,North America,English,Business profile,yes,known,Free company profile
+LinkedIn Company Page,https://www.linkedin.com,USA,North America,English,Business profile,yes,known,Free company page; global
+Storeboard,https://www.storeboard.com,USA,North America,English,Local business directory,yes,search,Free listing
+APSense,https://www.apsense.com,USA,North America,English,Startup/SME directory,freemium,search,Business network
+Find-Us-Here,https://www.find-us-here.com,USA,North America,English,Local business directory,yes,known,Free listing
+EnrollBusiness USA,https://us.enrollbusiness.com,USA,North America,English,Local business directory,yes,known,Free listing
+Cybo,https://www.cybo.com,USA,North America,English,Local business directory,yes,search,Global free directory
+Infobel,https://www.infobel.com,USA,North America,English,Local business directory,yes,search,Global directory
+Lacartes,https://www.lacartes.com,USA,North America,English,Local business directory,yes,search,US/Canada listings
+Tupalo,https://tupalo.co,USA,North America,English,Maps/Reviews,yes,search,Global
+Kompass USA,https://us.kompass.com,USA,North America,English,Supplier directory,freemium,search,Free basic B2B listing
+eBusinessPages,https://www.ebusinesspages.com,USA,North America,English,Local business directory,yes,known,Free listing
+Expressbusinessdirectory,https://www.expressbusinessdirectory.com,USA,North America,English,Local business directory,yes,known,Free listing
+CallUpContact,https://www.callupcontact.com,USA,North America,English,Local business directory,yes,known,Free listing
+Hub.biz,https://www.hub.biz,USA,North America,English,Local business directory,yes,known,Free listing
+ZipLeaf,https://www.zipleaf.us,USA,North America,English,Local business directory,yes,known,Free listing
+Bizhwy,https://www.bizhwy.com,USA,North America,English,Local business directory,yes,known,Free listing
+Trustpilot,https://www.trustpilot.com,USA,North America,English,Maps/Reviews,freemium,known,Free business account; global
+Craigslist,https://www.craigslist.org,USA,North America,English,Classifieds,freemium,known,Some categories free; services paid in many cities
+Locanto USA,https://www.locanto.com,USA,North America,English,Classifieds,freemium,known,Free classifieds
+Geebo,https://geebo.com,USA,North America,English,Classifieds,yes,known,Free classifieds
+AmericanListed,https://www.americanlisted.com,USA,North America,English,Classifieds,yes,known,Free classifieds
+Adpost,https://www.adpost.com,USA,North America,English,Classifieds,yes,known,Free classifieds US/Canada
+ClassifiedAds.com,https://www.classifiedads.com,USA,North America,English,Classifieds,yes,known,Free classifieds
+Hoobly,https://www.hoobly.com,USA,North America,English,Classifieds,yes,known,Free classifieds
+USFreeAds,https://www.usfreeads.com,USA,North America,English,Classifieds,freemium,known,Free basic ads
+SAM.gov,https://sam.gov,USA,North America,English,Business profile,yes,known,US federal supplier registration; foreign entities allowed; for govt contracts only
+Go4WorldBusiness,https://www.go4worldbusiness.com,USA,North America,English,B2B marketplace,freemium,known,Global B2B; free basic membership
+Tradewheel,https://www.tradewheel.com,USA,North America,English,B2B marketplace,freemium,known,Global B2B marketplace
+ExportHub,https://www.exporthub.com,USA,North America,English,B2B marketplace,freemium,known,Global B2B marketplace
+Manufacturer.com,https://www.manufacturer.com,USA,North America,English,B2B marketplace,freemium,known,Global B2B
+Clutch,https://clutch.co,USA,North America,English,Business profile,yes,known,Mostly service firms
+Owler,https://www.owler.com,USA,North America,English,Business profile,yes,known,Free company profile
+ZoomInfo Company Profile,https://www.zoominfo.com,USA,North America,English,Business profile,unconfirmed,known,Company data; claim profile
+Bizapedia,https://www.bizapedia.com,USA,North America,English,Business profile,unconfirmed,known,US registered companies
+OpenCorporates,https://opencorporates.com,USA,North America,English,Business profile,unconfirmed,known,"Registry data, not self-listing"
+American Chemistry Council,https://www.americanchemistry.com,USA,North America,English,Association directory,unconfirmed,known,Member directory; membership paid
+National Lime Association,https://www.lime.org,USA,North America,English,Association directory,unconfirmed,known,Lime industry association; membership
+AIST,https://www.aist.org,USA,North America,English,Association directory,unconfirmed,known,Iron & steel association; member directory
+Water Environment Federation,https://www.wef.org,USA,North America,English,Association directory,unconfirmed,known,Water sector association
+AWWA Buyers Guide,https://www.awwa.org,USA,North America,English,Association directory,unconfirmed,known,Water works association buyers guide
+SME (Mining),https://www.smenet.org,USA,North America,English,Association directory,unconfirmed,known,Mining association
+TAPPI,https://www.tappi.org,USA,North America,English,Association directory,unconfirmed,known,Pulp & paper association
+Chemistry Industry Association of Canada,https://canadianchemistry.ca,Canada,North America,English,Association directory,unconfirmed,known,Member directory
+Yellowpages.ca,https://www.yellowpages.ca,Canada,North America,English,Yellow pages,freemium,search,Free basic listing; Canadian address
+PagesJaunes.ca,https://www.pagesjaunes.ca,Canada,North America,French,Yellow pages,freemium,known,Quebec French yellow pages; Canadian address
+411.ca,https://411.ca,Canada,North America,English,Local business directory,yes,known,Canadian address
+Canada411,https://www.canada411.ca,Canada,North America,English,Local business directory,freemium,known,Yellow Pages group
+ProfileCanada,https://www.profilecanada.com,Canada,North America,English,Supplier directory,yes,search,Canadian business directory
+CanadaOne,https://www.canadaone.com,Canada,North America,English,Startup/SME directory,yes,search,Canadian SME directory
+GoldBook.ca,https://www.goldbook.ca,Canada,North America,English,Local business directory,yes,search,Canadian address
+Websites.ca,https://www.websites.ca,Canada,North America,English,General web directory,yes,search,Canadian web directory
+Hotfrog Canada,https://www.hotfrog.ca,Canada,North America,English,Local business directory,yes,search,Free listing
+Opendi Canada,https://www.opendi.ca,Canada,North America,English,Local business directory,yes,search,Free listing
+Cylex Canada,https://www.cylex-canada.ca,Canada,North America,English,Local business directory,yes,search,Free listing
+MySheriff,https://www.mysheriff.ca,Canada,North America,English,Local business directory,yes,search,Free listing
+FindHere,https://www.findhere.ca,Canada,North America,English,Local business directory,yes,search,Free listing
+Fyple Canada,https://www.fyple.ca,Canada,North America,English,Local business directory,yes,search,Free listing
+OurBis,https://www.ourbis.ca,Canada,North America,English,Local business directory,yes,search,Free listing
+MisterWhat Canada,https://ca.misterwhat.com,Canada,North America,English,Local business directory,yes,search,Free listing
+FoundLocally,https://www.foundlocally.com,Canada,North America,English,Local business directory,yes,search,Free listing
+CanadianPlanet,https://www.canadianplanet.net,Canada,North America,English,General web directory,yes,search,Canadian web directory
+iBegin,https://www.ibegin.com,Canada,North America,English,Local business directory,yes,search,Free listing
+Yelp Canada,https://www.yelp.ca,Canada,North America,English,Maps/Reviews,yes,search,Free business page
+Kompass Canada,https://ca.kompass.com,Canada,North America,English,Supplier directory,freemium,search,Free basic B2B listing
+Frasers,https://www.frasers.com,Canada,North America,English,Supplier directory,freemium,known,Canadian industrial supplier directory
+Canadian Company Capabilities,https://ised-isde.canada.ca/site/canadian-company-capabilities/en,Canada,North America,English,Supplier directory,yes,known,Free; for businesses operating in Canada
+Kijiji,https://www.kijiji.ca,Canada,North America,English,Classifieds,freemium,known,Free classifieds
+Canadian Mining Journal,https://www.canadianminingjournal.com,Canada,North America,English,Chemical/Industrial directory,unconfirmed,known,Mining suppliers guide
+CIM (Canadian Institute of Mining),https://www.cim.org,Canada,North America,English,Association directory,unconfirmed,known,Mining association
+Canadian Manufacturing,https://www.canadianmanufacturing.com,Canada,North America,English,Chemical/Industrial directory,unconfirmed,known,Manufacturing media
+ICRIQ,https://www.icriq.com,Canada,North America,French,Supplier directory,yes,known,Quebec industrial directory; free for Quebec firms
+Farms.com,https://www.farms.com,Canada,North America,English,Chemical/Industrial directory,unconfirmed,known,Agriculture directory
+TrepUp,https://www.trepup.com,Canada,North America,English,Startup/SME directory,yes,search,SME network
+WhoDoYou,https://www.whodoyou.com,Canada,North America,English,Maps/Reviews,yes,search,Canada local reviews
+FoodPages CA,https://www.foodpages.ca,Canada,North America,English,Local business directory,unconfirmed,search,Food only
+BizPages,https://www.bizpages.org,USA,North America,English,Local business directory,yes,search,Free listing
+ProvenExpert,https://www.provenexpert.com,USA,North America,English,Maps/Reviews,freemium,search,Reviews profile
+Just Landed,https://www.justlanded.com,USA,North America,English,Classifieds,yes,search,Expat classifieds/directory
+Ailoq,https://www.ailoq.com,USA,North America,English,Local business directory,yes,search,Free listing
+Zeemaps,https://www.zeemaps.com,USA,North America,English,Maps/Reviews,unconfirmed,search,Map tool
+OpenStreetMap,https://www.openstreetmap.org,USA,North America,English,Maps/Reviews,yes,search,Add business POI free
+Waze,https://www.waze.com,USA,North America,English,Maps/Reviews,yes,search,Free location listing
+TomTom,https://www.tomtom.com,USA,North America,English,Maps/Reviews,yes,search,Map data
+HERE WeGo,https://wego.here.com,USA,North America,English,Maps/Reviews,yes,search,Map data
+Sección Amarilla,https://www.seccionamarilla.com.mx,Mexico,North America,Spanish,Yellow pages,freemium,known,Mexico yellow pages; Mexican address
+Directorio MiPyME (Secretaría de Economía),https://www.economia.gob.mx/directoriomipyme/regform.php,Mexico,North America,Spanish,Startup/SME directory,yes,search,Govt SME registry; Mexican firms
+Dirind Directorio Industrial,https://dirind.com,Mexico,North America,Spanish,Chemical/Industrial directory,yes,search,Industrial directory; company registration form
+Mexico Industry Directorio,https://mexicoindustry.com/directorio.php,Mexico,North America,Spanish,Chemical/Industrial directory,unconfirmed,search,Industrial supplier directory
+Cosmos Online,https://www.cosmos.com.mx,Mexico,North America,Spanish,Chemical/Industrial directory,freemium,search,Industrial B2B; has chemical industry guide
+Cylex México,https://www.cylex.com.mx,Mexico,North America,Spanish,Local business directory,yes,known,Free listing
+Hotfrog México,https://www.hotfrog.com.mx,Mexico,North America,Spanish,Local business directory,yes,known,Free listing
+Infoisinfo México,https://www.infoisinfo.com.mx,Mexico,North America,Spanish,Local business directory,yes,known,Free listing
+Tuugo México,https://www.tuugo.com.mx,Mexico,North America,Spanish,Local business directory,yes,known,Free listing
+Opendi México,https://www.opendi.com.mx,Mexico,North America,Spanish,Local business directory,yes,known,Free listing
+Vivanuncios,https://www.vivanuncios.com.mx,Mexico,North America,Spanish,Classifieds,freemium,known,Free classifieds
+Mercado Libre México,https://www.mercadolibre.com.mx,Mexico,North America,Spanish,B2B marketplace,freemium,known,Free to list; commission on sales
+Locanto México,https://www.locanto.com.mx,Mexico,North America,Spanish,Classifieds,freemium,known,Free classifieds
+Doplim México,https://www.doplim.com.mx,Mexico,North America,Spanish,Classifieds,yes,known,Free classifieds
+Anunico México,https://www.anunico.com.mx,Mexico,North America,Spanish,Classifieds,yes,known,Free classifieds
+Clasf México,https://www.clasf.mx,Mexico,North America,Spanish,Classifieds,yes,known,Free classifieds
+Mexicoxport,https://www.mexicoxport.com,Mexico,North America,Spanish,Export/Trade portal,unconfirmed,known,Mexican export directory
+ANIQ,https://aniq.org.mx,Mexico,North America,Spanish,Association directory,unconfirmed,known,Chemical industry association
+CANACERO,https://www.canacero.org.mx,Mexico,North America,Spanish,Association directory,unconfirmed,known,Steel chamber
+CAMIMEX,https://camimex.org.mx,Mexico,North America,Spanish,Association directory,unconfirmed,known,Mining chamber
+Páginas Amarillas Panamá,https://www.paginasamarillas.com.pa,Panama,Central America & Caribbean,Spanish,Yellow pages,unconfirmed,search,Local yellow pages
+Encuentra24,https://www.encuentra24.com,Panama,Central America & Caribbean,Spanish,Classifieds,freemium,known,"Central America classifieds (PA, CR, GT, SV, HN, NI)"
+Corotos,https://www.corotos.com.do,Dominican Republic,Central America & Caribbean,Spanish,Classifieds,yes,known,Free classifieds
+ClasificadosOnline,https://www.clasificadosonline.com,Puerto Rico,Central America & Caribbean,Spanish,Classifieds,freemium,known,Puerto Rico classifieds
+AmCham Guatemala Digital Directories,https://amchamguate.com/directoriosdigitales/en/,Guatemala,Central America & Caribbean,Spanish,Association directory,unconfirmed,search,Member directory
+FindYello,https://www.findyello.com,Jamaica,Central America & Caribbean,English,Yellow pages,freemium,search,"Caribbean yellow pages (Jamaica, T&T, Barbados, Bahamas, Guyana etc.)"
+Bahamas Local,https://www.bahamaslocal.com,Bahamas,Central America & Caribbean,English,Local business directory,yes,known,Free listing; Bahamas
+Trinidad & Tobago Chamber,https://chamber.org.tt,Trinidad and Tobago,Central America & Caribbean,English,Association directory,unconfirmed,search,Member directory
+ConnectAmericas (IDB),https://connectamericas.com,Brazil,South America,Spanish,B2B marketplace,yes,search,IDB free B2B network for the Americas; ES/PT/EN
+BNamericas Suppliers,https://www.bnamericas.com/pt/fornecedores,Chile,South America,Spanish,Supplier directory,unconfirmed,search,Infrastructure/mining supplier directory; mostly paid
+Portal Minero Directorio de Proveedores,https://www.portalminero.com/directorio-de-proveedores,Chile,South America,Spanish,Chemical/Industrial directory,unconfirmed,search,Mining suppliers directory
+Mercantil.com,https://www.mercantil.com,Chile,South America,Spanish,Supplier directory,freemium,search,Chile B2B directory; free registration
+Empresite Chile,https://empresite.eleconomistaamerica.cl,Chile,South America,Spanish,Business profile,yes,known,Free company profile
+Empresite Colombia,https://empresite.eleconomistaamerica.co,Colombia,South America,Spanish,Business profile,yes,search,Free company profile per FAQ
+Empresite Argentina,https://empresite.eleconomistaamerica.com.ar,Argentina,South America,Spanish,Business profile,yes,known,Free company profile
+Empresite Perú,https://empresite.eleconomistaamerica.pe,Peru,South America,Spanish,Business profile,yes,known,Free company profile
+Yapo.cl,https://www.yapo.cl,Chile,South America,Spanish,Classifieds,freemium,known,Chile classifieds
+Mercado Libre Chile,https://www.mercadolibre.cl,Chile,South America,Spanish,B2B marketplace,freemium,known,Free to list; commission on sales
+Infoisinfo Chile,https://www.infoisinfo.cl,Chile,South America,Spanish,Local business directory,yes,known,Free listing
+Tuugo Chile,https://www.tuugo.cl,Chile,South America,Spanish,Local business directory,yes,known,Free listing
+Opendi Chile,https://www.opendi.cl,Chile,South America,Spanish,Local business directory,yes,known,Free listing
+Locanto Chile,https://www.locanto.cl,Chile,South America,Spanish,Classifieds,freemium,known,Free classifieds
+Doplim Chile,https://www.doplim.cl,Chile,South America,Spanish,Classifieds,yes,known,Free classifieds
+Minería Chilena,https://www.mch.cl,Chile,South America,Spanish,Chemical/Industrial directory,unconfirmed,search,Mining media; supplier guide
+Páginas Amarillas Colombia,https://www.paginasamarillas.com.co,Colombia,South America,Spanish,Yellow pages,unconfirmed,known,Colombia yellow pages
+Informa Colombia,https://www.informacolombia.com,Colombia,South America,Spanish,Business profile,unconfirmed,search,Company data directory
+Infoisinfo Colombia,https://www.infoisinfo.com.co,Colombia,South America,Spanish,Local business directory,yes,known,Free listing
+Tuugo Colombia,https://www.tuugo.com.co,Colombia,South America,Spanish,Local business directory,yes,known,Free listing
+Opendi Colombia,https://www.opendi.com.co,Colombia,South America,Spanish,Local business directory,yes,known,Free listing
+Locanto Colombia,https://www.locanto.com.co,Colombia,South America,Spanish,Classifieds,freemium,known,Free classifieds
+Mercado Libre Colombia,https://www.mercadolibre.com.co,Colombia,South America,Spanish,B2B marketplace,freemium,known,Free to list; commission on sales
+Páginas Amarillas Argentina,https://www.paginasamarillas.com.ar,Argentina,South America,Spanish,Yellow pages,freemium,search,Argentina yellow pages
+Argentino.com.ar,https://www.argentino.com.ar,Argentina,South America,Spanish,Local business directory,yes,search,Argentina business guide
+Guía de la Industria,https://www.guiadelaindustria.com,Argentina,South America,Spanish,Chemical/Industrial directory,freemium,known,Argentine industrial guide
+Mercado Libre Argentina,https://www.mercadolibre.com.ar,Argentina,South America,Spanish,B2B marketplace,freemium,known,Free to list; commission on sales
+Infoisinfo Argentina,https://www.infoisinfo.com.ar,Argentina,South America,Spanish,Local business directory,yes,known,Free listing
+Tuugo Argentina,https://www.tuugo.com.ar,Argentina,South America,Spanish,Local business directory,yes,known,Free listing
+Opendi Argentina,https://www.opendi.com.ar,Argentina,South America,Spanish,Local business directory,yes,known,Free listing
+Locanto Argentina,https://www.locanto.com.ar,Argentina,South America,Spanish,Classifieds,freemium,known,Free classifieds
+Doplim Argentina,https://www.doplim.com.ar,Argentina,South America,Spanish,Classifieds,yes,known,Free classifieds
+Alamaula,https://www.alamaula.com,Argentina,South America,Spanish,Classifieds,yes,known,Free classifieds
+Páginas Amarillas Perú,https://www.paginasamarillas.com.pe,Peru,South America,Spanish,Yellow pages,unconfirmed,known,Peru yellow pages
+Rumbo Minero,https://www.rumbominero.com,Peru,South America,Spanish,Chemical/Industrial directory,unconfirmed,search,Mining media; suppliers directory (print)
+DePeru.com Empresas,https://www.deperu.com,Peru,South America,Spanish,Local business directory,unconfirmed,search,Peru business directory
+Infomercado Perú,https://infomercado.pe,Peru,South America,Spanish,Business profile,unconfirmed,search,Business directory
+Infoisinfo Perú,https://www.infoisinfo.com.pe,Peru,South America,Spanish,Local business directory,yes,known,Free listing
+Tuugo Perú,https://www.tuugo.pe,Peru,South America,Spanish,Local business directory,yes,known,Free listing
+Locanto Perú,https://www.locanto.com.pe,Peru,South America,Spanish,Classifieds,freemium,known,Free classifieds
+Mercado Libre Perú,https://www.mercadolibre.com.pe,Peru,South America,Spanish,B2B marketplace,freemium,known,Free to list
+Edina Ecuador,https://www.edina.com.ec,Ecuador,South America,Spanish,Yellow pages,unconfirmed,known,Ecuador telephone guide
+Mercado Libre Ecuador,https://www.mercadolibre.com.ec,Ecuador,South America,Spanish,B2B marketplace,freemium,known,Free to list
+Infoisinfo Venezuela,https://www.infoisinfo.com.ve,Venezuela,South America,Spanish,Local business directory,yes,known,Free listing
+Mercado Libre Venezuela,https://www.mercadolibre.com.ve,Venezuela,South America,Spanish,B2B marketplace,freemium,known,Free to list
+Mercado Libre Bolivia,https://www.mercadolibre.com.bo,Bolivia,South America,Spanish,B2B marketplace,freemium,known,Free to list
+Mercado Libre Uruguay,https://www.mercadolibre.com.uy,Uruguay,South America,Spanish,B2B marketplace,freemium,known,Free to list
+Mercado Libre Paraguay,https://www.mercadolibre.com.py,Paraguay,South America,Spanish,B2B marketplace,freemium,known,Free to list
+Mercado Libre Costa Rica,https://www.mercadolibre.co.cr,Costa Rica,Central America & Caribbean,Spanish,B2B marketplace,freemium,known,Free to list
+Mercado Libre República Dominicana,https://www.mercadolibre.com.do,Dominican Republic,Central America & Caribbean,Spanish,B2B marketplace,freemium,known,Free to list
+Mercado Libre Panamá,https://www.mercadolibre.com.pa,Panama,Central America & Caribbean,Spanish,B2B marketplace,freemium,known,Free to list
+Mercado Libre Guatemala,https://www.mercadolibre.com.gt,Guatemala,Central America & Caribbean,Spanish,B2B marketplace,freemium,known,Free to list
+GuiaMais,https://www.guiamais.com.br,Brazil,South America,Portuguese,Yellow pages,freemium,search,Brazil yellow pages
+Apontador,https://www.apontador.com.br,Brazil,South America,Portuguese,Maps/Reviews,yes,search,Brazil local listings
+TeleListas,https://www.telelistas.net,Brazil,South America,Portuguese,Yellow pages,freemium,search,Brazil phone directory
+Solutudo,https://www.solutudo.com.br,Brazil,South America,Portuguese,Local business directory,yes,search,Free registration (cadastro gratuito)
+Cylex Brasil,https://www.cylex.com.br,Brazil,South America,Portuguese,Local business directory,yes,search,Free listing
+Hotfrog Brasil,https://www.hotfrog.com.br,Brazil,South America,Portuguese,Local business directory,yes,search,Free listing
+Opendi Brasil,https://www.opendi.com.br,Brazil,South America,Portuguese,Local business directory,yes,search,Free listing
+MisterWhat Brasil,https://www.misterwhat.com.br,Brazil,South America,Portuguese,Local business directory,yes,search,Free listing
+Tuugo Brasil,https://www.tuugo.com.br,Brazil,South America,Portuguese,Local business directory,yes,known,Free listing
+B2Brazil,https://b2brazil.com,Brazil,South America,Portuguese,B2B marketplace,freemium,search,Brazil B2B portal; free supplier registration
+AECweb,https://www.aecweb.com.br,Brazil,South America,Portuguese,Chemical/Industrial directory,unconfirmed,search,Construction/engineering supplier guide incl. effluent treatment
+Mercado Livre,https://www.mercadolivre.com.br,Brazil,South America,Portuguese,B2B marketplace,freemium,known,Free to list; commission
+OLX Brasil,https://www.olx.com.br,Brazil,South America,Portuguese,Classifieds,freemium,known,Free classifieds
+Reclame Aqui,https://www.reclameaqui.com.br,Brazil,South America,Portuguese,Maps/Reviews,freemium,known,Free company profile
+Econodata,https://www.econodata.com.br,Brazil,South America,Portuguese,Business profile,unconfirmed,known,Company data
+Locanto Brasil,https://www.locanto.com.br,Brazil,South America,Portuguese,Classifieds,freemium,known,Free classifieds
+Clasf Brasil,https://www.clasf.com.br,Brazil,South America,Portuguese,Classifieds,yes,known,Free classifieds
+ABIQUIM,https://abiquim.org.br,Brazil,South America,Portuguese,Association directory,unconfirmed,known,Chemical industry association
+BrasilAgro Guia de Fornecedores,https://www.brasilagro.com.br,Brazil,South America,Portuguese,Chemical/Industrial directory,unconfirmed,search,Agribusiness supplier guide
+Habitissimo Brasil,https://www.habitissimo.com.br,Brazil,South America,Portuguese,Local business directory,freemium,search,Construction/home services
+Chemical Week Buyers Guide,https://www.chemweek.com,USA,North America,English,Chemical/Industrial directory,unconfirmed,known,Chemical industry media; buyers guide
+Yellow.place,https://yellow.place,USA,North America,English,Local business directory,yes,known,Global free business directory
+iGlobal,https://www.iglobal.co,USA,North America,English,Local business directory,yes,known,Global free business directory
+Curlie,https://curlie.org,USA,North America,English,General web directory,yes,search,Successor of DMOZ; free human-edited submission; slow review
+Facebook Business Page,https://www.facebook.com,USA,North America,English,Business profile,yes,search,Free page; global
+LesPAC,https://www.lespac.com,Canada,North America,French,Classifieds,freemium,known,Quebec French classifieds
+Mining Association of Canada,https://mining.ca,Canada,North America,English,Association directory,unconfirmed,known,Member association
